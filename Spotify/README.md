@@ -43,5 +43,5 @@ Open the deck first if you want the story, the report if you want to filter the 
 
 - The three CSVs are a snapshot from early November 2024. The figures are frozen at that date and the charts have moved since.
 - Streams in the artist table are in millions. Drake's 104,837 is 104.8 billion.
-- Known issue: the number format on the Power BI visuals abbreviates the artist totals, so Drake's 104,837 is labelled "105K". The value behind it is right, the label is wrong, and it should read as millions. The Excel dashboard shows the same figures unformatted, which is the safer one to quote.
+- Known issue: the number format on the Power BI visuals abbreviates the artist totals, so Drake's 104,837 is labelled "105K". The value behind it is right, the label is wrong, and it should read as millions. The Excel dashboard shows the same figures unformatted, which is the safer one to quote. The same unit slip appears on a few slides of the deck, where figures that are in millions are written as plain counts.
 - A few accented names in the song table arrived double encoded, so an n with a tilde is stored as two characters. Clean those on re-import before grouping by name.
