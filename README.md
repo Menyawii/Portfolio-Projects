@@ -19,6 +19,9 @@ Spotify streaming data across songs, artists and monthly listeners, built into t
 ### Data Careers Survey
 A Power BI report on the Data Professional Survey, 630 respondents. It covers what the data roles pay, which languages people actually use, and how they rate their pay against their work-life balance. Published to the web so it opens without a Power BI account.
 
+### Sales Performance
+A Power BI report on two years of retail orders across five Romanian cities, built around three questions: which category carries the revenue, when in the week the sales land, and where returns are eating into them. Three pages, published to the web.
+
 ## Structure
 
 Every project folder follows the same layout:
