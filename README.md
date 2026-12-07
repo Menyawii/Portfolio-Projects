@@ -1,6 +1,6 @@
 # Data Analytics Portfolio
 
-End-to-end analytics case studies. Each project runs through the same six stages, with a notebook and a short executive summary at every stage, so the reasoning is readable without opening the code.
+Analytics work in one place: three case studies that run through the same six stages, a streaming analysis with the dashboards and the data behind it, and two published Power BI reports. Every folder opens with a README that says what the project asked and what it found.
 
 ## Projects
 
@@ -24,7 +24,9 @@ A Power BI report on two years of retail orders across five Romanian cities, bui
 
 ## Structure
 
-Every project folder follows the same layout:
+The folders do not all hold the same thing, because the projects do not all produce the same thing.
+
+**The case studies** (Automatidata, TikTok, Waze) run through six stages, each with a notebook and a short executive summary:
 
 ```
 project/
@@ -35,6 +37,10 @@ project/
   regression_analysis/   regression modelling
   machine_learning/      model building and evaluation
 ```
+
+**Spotify** holds the working files: the Power BI report, the Excel workbook, the presentation, and the three CSVs the analysis was built on.
+
+**Data Careers Survey** and **Sales Performance** are published dashboards. The folder holds the README with the findings and the link to the live report, which opens in a browser without Power BI installed.
 
 ## Links
 
