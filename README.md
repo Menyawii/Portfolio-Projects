@@ -16,6 +16,9 @@ User churn analysis on Waze app data. Understanding the data, EDA, hypothesis te
 ### Spotify
 Spotify streaming data across songs, artists and monthly listeners, built into two dashboards: a Power BI report and an Excel pivot workbook. It looks at which songs and artists hold the most streams over time, whether a high chart peak or a long stay on the chart matters more, and how much of an artist's total comes from being featured on someone else's record.
 
+### Data Careers Survey
+A Power BI report on the Data Professional Survey, 630 respondents. It covers what the data roles pay, which languages people actually use, and how they rate their pay against their work-life balance. Published to the web so it opens without a Power BI account.
+
 ## Structure
 
 Every project folder follows the same layout:
