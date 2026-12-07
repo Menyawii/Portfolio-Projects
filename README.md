@@ -1,2 +1,34 @@
-# Portfolio-Projects
-This repository contains my data science, analysis projects. These projects reflect what I’ve learned and the skills I’m building.
+# Data Analytics Portfolio
+
+End-to-end analytics case studies. Each project runs through the same six stages, with a notebook and a short executive summary at every stage, so the reasoning is readable without opening the code.
+
+## Projects
+
+### Automatidata
+New York City Taxi and Limousine Commission data. A full PACE-framed project: proposal, understanding the data, exploratory analysis, hypothesis testing, regression analysis, and machine learning, with an executive summary at each stage.
+
+### TikTok
+Classifying claims in TikTok videos, separating claims from opinions. Proposal, understanding the data, EDA, hypothesis testing, regression, and a classification model, framed as a data team working alongside a product team.
+
+### Waze
+User churn analysis on Waze app data. Understanding the data, EDA, hypothesis testing, and a regression model looking at what drives churn.
+
+## Structure
+
+Every project folder follows the same layout:
+
+```
+project/
+  project_proposal/      scope, milestones, PACE strategy
+  Understand The Data/   first pass, data dictionary, structure checks
+  EDA/                   exploratory analysis notebook + executive summary
+  hypothesis_testing/    statistical tests and what they concluded
+  regression_analysis/   regression modelling
+  machine_learning/      model building and evaluation
+```
+
+## Links
+
+- Portfolio page: https://rune-fir-98a.notion.site/Yousef-El-Menyawi-17d76599224d805cb708f73c5a9a5390
+- LinkedIn: https://www.linkedin.com/in/yousef-menyawi-42a830220
+- Fiverr: https://www.fiverr.com/users/yousef_menyawi
