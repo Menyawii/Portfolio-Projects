@@ -1,6 +1,6 @@
 # Spotify Streaming Analysis
 
-Three exports of the public Spotify charts turned into two dashboards: an Excel workbook for the pivot work and a Power BI report for the interactive view. The question behind it was simple. Everyone knows what is at the top of the chart today, but which songs and artists actually hold the most streams over years, and how much of that comes from being featured on someone else's record.
+Three exports of the public Spotify charts, turned into two dashboards and a presentation: an Excel workbook for the pivot work, a Power BI report for the interactive view, and a deck that walks through how the data was collected and what the team read in it. The question behind it was simple. Everyone knows what is at the top of the chart today, but which songs and artists actually hold the most streams over years, and how much of that comes from being featured on someone else's record.
 
 ## What is in the folder
 
@@ -8,6 +8,7 @@ Three exports of the public Spotify charts turned into two dashboards: an Excel 
 | --- | --- | --- |
 | `Spotidash.pbix` | The Power BI report. One page, six visuals and two slicers, one for artist and one for song. | Power BI Desktop |
 | `exceldash.xlsm` | The Excel workbook. The three data sheets plus a pivot dashboard on `Sheet4`. | Excel |
+| `Spotify-Charts-Analysis.pptx` | The presentation: how the data was collected, the three source tables, and the insights. | PowerPoint, Slides or Keynote |
 | `global_data.csv` | 7,138 songs: weeks on chart, weeks in the top 10, peak position, weeks at number 1, peak streams, total streams. | Excel, Power BI, or any CSV reader |
 | `artists_data1.csv` | 2,998 artists: total streams, daily streams, and the split between streams as the lead artist, solo, and as a feature. | same |
 | `listeners_data.csv` | 2,500 artists: monthly listeners, the day's change, peak rank, peak listeners. | same |
@@ -32,8 +33,15 @@ The Power BI page has total streams by artist, peak streams by song, a table of 
 
 The Excel dashboard on `Sheet4` works the same questions through pivot tables: the top artists by streams with their lead, solo and feature split, solo against feature for the same artists, the artists whose streams come mostly from features, the top songs by total streams, and the share of each artist's streams that came from features.
 
+## The presentation
+
+The deck is the walkthrough that goes with the two dashboards. It starts with how the data was collected, web scraping with Python (requests and BeautifulSoup) against the public Spotify chart tables, then shows the three tables that came out of it and the Excel data model built on them. From there it moves to the team's read of the numbers: the biggest single-week peaks, the artist with the highest daily stream count, which is Tyler, The Creator at 87 million a day, and who lived in the top 10 the longest. That last one goes to The Weeknd, 196 weeks in the top 10 across his catalogue, ahead of Drake on 188 and Ed Sheeran on 179.
+
+Open the deck first if you want the story, the report if you want to filter the data yourself.
+
 ## Data notes
 
 - The three CSVs are a snapshot from early November 2024. The figures are frozen at that date and the charts have moved since.
 - Streams in the artist table are in millions. Drake's 104,837 is 104.8 billion.
+- Known issue: the number format on the Power BI visuals abbreviates the artist totals, so Drake's 104,837 is labelled "105K". The value behind it is right, the label is wrong, and it should read as millions. The Excel dashboard shows the same figures unformatted, which is the safer one to quote.
 - A few accented names in the song table arrived double encoded, so an n with a tilde is stored as two characters. Clean those on re-import before grouping by name.
