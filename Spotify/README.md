@@ -2,11 +2,13 @@
 
 Three exports of the public Spotify charts, turned into two dashboards and a presentation: an Excel workbook for the pivot work, a Power BI report for the interactive view, and a deck that walks through how the data was collected and what the team read in it. The question behind it was simple. Everyone knows what is at the top of the chart today, but which songs and artists actually hold the most streams over years, and how much of that comes from being featured on someone else's record.
 
+**Live dashboard:** https://app.powerbi.com/view?r=eyJrIjoiOGMxYmU1ZDItZDNiMC00MzRlLWJmMzctNjIyOGJlMjE5MzA4IiwidCI6ImVhZjYyNGM4LWEwYzQtNDE5NS04N2QyLTQ0M2U1ZDc1MTZjZCIsImMiOjh9
+
 ## What is in the folder
 
 | File | What it is | Open it with |
 | --- | --- | --- |
-| `Spotidash.pbix` | The Power BI report. One page, six visuals and two slicers, one for artist and one for song. | Power BI Desktop |
+| `Spotidash.pbix` | The Power BI report. One page, seven visuals and two slicers, one for artist and one for song. The published version is linked above and opens without Power BI installed. | Power BI Desktop |
 | `exceldash.xlsm` | The Excel workbook. The three data sheets plus a pivot dashboard on `Sheet4`. | Excel |
 | `Spotify-Charts-Analysis.pptx` | The presentation: how the data was collected, the three source tables, and the insights. | PowerPoint, Slides or Keynote |
 | `global_data.csv` | 7,138 songs: weeks on chart, weeks in the top 10, peak position, weeks at number 1, peak streams, total streams. | Excel, Power BI, or any CSV reader |
