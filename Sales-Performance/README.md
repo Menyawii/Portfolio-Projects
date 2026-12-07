@@ -30,6 +30,7 @@ Three pages, with a slicer rail down the left of each: time of day, region, a da
 
 ## Data notes
 
+- The figures in this report are sample data, not a client's real results. The orders, totals and names are there to show what the dashboard does.
 - The date range starts on 26 October 2022, so 2022 is a two-month stub against twelve months in 2023 and ten in 2024. Any year-on-year comparison on this report compares a stub to a full year, and the same is true of the year-on-year growth card.
 - The first KPI card is titled "Total Profite"; the measure behind it is profit.
 - The hourly matrix stores its cells as conditional formatting, so the numbers are visible but the cell formatting carries most of the meaning.
