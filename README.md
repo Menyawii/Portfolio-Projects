@@ -13,6 +13,9 @@ Classifying claims in TikTok videos, separating claims from opinions. Proposal, 
 ### Waze
 User churn analysis on Waze app data. Understanding the data, EDA, hypothesis testing, and a regression model looking at what drives churn.
 
+### Spotify
+Spotify streaming data across songs, artists and monthly listeners, built into two dashboards: a Power BI report and an Excel pivot workbook. It looks at which songs and artists hold the most streams over time, whether a high chart peak or a long stay on the chart matters more, and how much of an artist's total comes from being featured on someone else's record.
+
 ## Structure
 
 Every project folder follows the same layout:
