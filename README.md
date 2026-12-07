@@ -31,4 +31,4 @@ project/
 
 - Portfolio page: https://rune-fir-98a.notion.site/Yousef-El-Menyawi-17d76599224d805cb708f73c5a9a5390
 - LinkedIn: https://www.linkedin.com/in/yousef-menyawi-42a830220
-- Fiverr: https://www.fiverr.com/users/yousef_menyawi
+- Email: ymenyawi@gmail.com
