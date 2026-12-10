@@ -67,6 +67,7 @@ I left out anything the source cannot support. There is no cost, capacity or rev
 Cyclistic-Bike-Share/
 ├── README.md                        this file
 ├── data/
+│   ├── README.md                    what the sample is and what each column holds
 │   └── target_table_sample.csv      a 1,669-row sample of the query's output
 ├── docs/
 │   ├── README.md                    index of the five documents
@@ -76,6 +77,7 @@ Cyclistic-Bike-Share/
 │   ├── project-requirements.pdf     scope, dependencies, success criteria
 │   └── strategy-document.pdf        the dashboard spec
 ├── sql/
+│   ├── README.md                    what the query does
 │   └── extraction_code.sql          the BigQuery query that builds the dataset
 ├── tableau/
 │   ├── README.md                    the workbook's tabs, worksheets and calculated fields
