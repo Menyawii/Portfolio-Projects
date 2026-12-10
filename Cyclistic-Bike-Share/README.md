@@ -23,7 +23,7 @@ Trip dates are shifted forward five years in the query, so the analysis reads as
 
 The query turns raw rides into the small table Tableau can draw fast. It joins each trip's start and end coordinates to a zip code, a borough and a neighborhood, attaches the weather for the day the trip started, rounds duration into ten-minute buckets, and groups everything down to one row per user type, start location, end location, day, weather and duration bucket, with a count of trips.
 
-That aggregated table is the only input the workbook needs. The workbook holds three dashboards and ten worksheets:
+That aggregated table is the only input the workbook needs. The workbook holds three dashboards built from nine worksheets:
 
 | Tab | What it answers |
 | --- | --- |
@@ -69,17 +69,21 @@ Cyclistic-Bike-Share/
 ├── data/
 │   └── target_table_sample.csv      a 1,669-row sample of the query's output
 ├── docs/
-│   ├── README.md                    index of the two documents
+│   ├── README.md                    index of the five documents
 │   ├── cyclistic-presentation.pdf   the 20-slide deck
-│   └── executive-summary.pdf        the project in two pages
+│   ├── executive-summary.pdf        the project in two pages
+│   ├── stakeholder-requirements.pdf the client brief
+│   ├── project-requirements.pdf     scope, dependencies, success criteria
+│   └── strategy-document.pdf        the dashboard spec
 ├── sql/
 │   └── extraction_code.sql          the BigQuery query that builds the dataset
-└── tableau/
-    └── README.md                    the workbook's tabs, worksheets and calculated fields
+├── tableau/
+│   ├── README.md                    the workbook's tabs, worksheets and calculated fields
+│   └── Cyclistic-Dashboard.twb      the Tableau workbook definition
 ```
 
 ## Notes
 
 - The full dataset the query produces is 58,406 rows and about 7 MB, so this folder carries a sample of it. Running [`sql/extraction_code.sql`](sql/extraction_code.sql) rebuilds the rest.
-- The packaged workbook (`.twbx`) embeds two extracts, one of them trip-level with bike IDs and station coordinates, and is too large to store here. The workbook's structure is written out in [`tableau/README.md`](tableau/README.md).
+- The workbook definition is in [`tableau/Cyclistic-Dashboard.twb`](tableau/Cyclistic-Dashboard.twb). It holds the build and not the data, so it needs its two extracts to render in Tableau Desktop; the packaged `.twbx` that embeds them is too large to store here. The tabs, worksheets and calculated fields are described in [`tableau/README.md`](tableau/README.md).
 - Cyclistic is a fictional operator; the Citi Bike trips are public data. The business scenario comes from the Google Business Intelligence Certificate.
