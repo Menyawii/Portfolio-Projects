@@ -1,8 +1,11 @@
 # tableau/
 
-The dashboard was built in Tableau Desktop. The workbook definition itself is not stored in this folder: the `.twb` holds the build but not the data, so it only opens with its two extracts present, and the packaged `.twbx` that carries those extracts is too large to keep in the repository.
+`Cyclistic-Dashboard.twb` is the Tableau workbook definition. It stores the build rather than the
+data, so it opens in Tableau Desktop only with its two extracts present; the packaged `.twbx` that
+carries those extracts is too large to keep in the repository.
 
-What is here is the workbook's structure, so the build can be read without opening it: three dashboards, ten worksheets, two data connections and four calculated fields.
+The workbook holds three dashboards built from nine worksheets, two data connections and five
+calculated fields, plus one empty dashboard named `Cyclistic Dashboard` that has no worksheets in it.
 
 | Tab (storyboard order) | Title | Worksheets | What it answers |
 | --- | --- | --- | --- |
@@ -10,7 +13,7 @@ What is here is the workbook's structure, so the build can be read without openi
 | Summer Trends | *Cyclistic Summer Trends* | `Metrics (Heat Map)`, `Metrics (July)`, `Metrics (August)`, `Metrics (September)`, `Summer Trends Table` | Where demand sits: borough and neighborhood maps, plus trips and average duration by neighborhood |
 | Top Trips | *Cyclistic Trip Minutes* | `Trip Minutes by Start Location`, `Trip Minutes by Destination` | How far riders go: total trip minutes by start and by end neighborhood |
 
-Calculated fields: `Number of Trips` (`COUNT([bikeid])`), `Start Months` (`MONTH([start_day])`), `Month` (month number to name), and `Metrics Selector` (a `CASE` on the Metrics parameter returning temperature, trip minutes, precipitation, wind speed or trip count).
+Calculated fields: `Number of Trips` (`COUNT([bikeid])`), `Start Months` (`MONTH([start_day])`), `Month` (month number to name), `Season` (month number to Winter, Spring, Summer or Fall), and `Metrics Selector` (a `CASE` on the Metrics parameter returning temperature, trip minutes, precipitation, wind speed or trip count).
 
 Parameters: **Metrics** drives what the maps colour by; **Demographic** is declared in the workbook but not used by any worksheet.
 
