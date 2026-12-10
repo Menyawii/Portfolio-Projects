@@ -60,7 +60,7 @@ Google-Fiber-Repeat-Calls/
 │   └── union_market.csv               the analysis-ready dataset, 1,350 rows
 ├── docs/
 │   ├── README.md                      index of the five documents
-│   ├── google-fiber-presentation.pdf  the 16-slide stakeholder deck
+│   ├── Google-Fiber-Repeat-Calls-Presentation.pdf  the 16-slide deck
 │   ├── executive-summary.pdf          the project in one document
 │   ├── stakeholder-requirements.pdf   the five stakeholders and six requirements
 │   ├── project-requirements.pdf       purpose, success criteria, roll-out
