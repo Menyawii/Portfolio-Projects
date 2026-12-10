@@ -68,6 +68,7 @@ Google-Fiber-Repeat-Calls/
 ├── sql/
 │   └── extraction_code.sql            the BigQuery query that builds the dataset
 └── tableau/
+    ├── README.md                      what the workbook contains and how to open it
     └── google-fiber-dashboard.twb     the workbook: seven worksheets, four tabs
 ```
 
