@@ -44,9 +44,9 @@ project/
   machine_learning/      model building and evaluation
 ```
 
-**Cyclistic-Bike-Share** holds its README, the BigQuery query in `sql/`, a 1,669-row sample of the dataset that query produces in `data/`, the workbook's tabs, worksheets and calculated fields written out in `tableau/`, and the deck and executive summary in `docs/`.
+**Cyclistic-Bike-Share** holds its README, the BigQuery query in `sql/`, a 1,669-row sample of the dataset that query produces in `data/`, the Tableau workbook and a note on its tabs, worksheets and calculated fields in `tableau/`, and the deck, the executive summary and the planning documents in `docs/`.
 
-**Google-Fiber-Repeat-Calls** holds its README, the union query in `sql/`, the full 1,350-row dataset in `data/`, the Tableau workbook itself in `tableau/`, and the deck and executive summary in `docs/`.
+**Google-Fiber-Repeat-Calls** holds its README, the union query in `sql/`, the full 1,350-row dataset in `data/`, the Tableau workbook itself in `tableau/`, and the deck, the executive summary and the planning documents in `docs/`.
 
 **Spotify** holds the working files: the Power BI report, the Excel workbook, the presentation, and the three CSVs the analysis was built on.
 
