@@ -1,6 +1,6 @@
 # Data Analytics Portfolio
 
-Analytics work in one place: three case studies that run through the same six stages, a streaming analysis with the dashboards and the data behind it, and two published Power BI reports. Every folder opens with a README that says what the project asked and what it found.
+Analytics work in one place: three case studies that run through the same six stages, a streaming analysis with the dashboards and the data behind it, two published Power BI reports, and two BI projects built end to end in BigQuery and Tableau. Most folders open with a README that says what the project asked and what it found.
 
 ## Projects
 
@@ -12,6 +12,12 @@ Classifying claims in TikTok videos, separating claims from opinions. Proposal, 
 
 ### Waze
 User churn analysis on Waze app data. Understanding the data, EDA, hypothesis testing, and a regression model looking at what drives churn.
+
+### Cyclistic Bike-Share
+A Tableau dashboard and a BigQuery pipeline answering one question for a bike-share operator: where should Cyclistic put its next stations in New York City? Rides are joined to zip boundaries and daily weather, aggregated into a table the dashboard can draw fast, and split by rider type throughout. Three dashboards: seasonality, neighborhood maps, and trip minutes by start and end location.
+
+### Google Fiber Repeat Calls
+A Tableau dashboard on why customers call support back, built from three market-level call tables unioned in BigQuery. The findings: repeat calls are front-loaded into the first two days, one market carries the repeat problem while another carries the volume, and internet and wifi issues drive the next-day repeats.
 
 ### Spotify
 Spotify streaming data across songs, artists and monthly listeners, built into two dashboards: a Power BI report and an Excel pivot workbook. It looks at which songs and artists hold the most streams over time, whether a high chart peak or a long stay on the chart matters more, and how much of an artist's total comes from being featured on someone else's record.
@@ -37,6 +43,10 @@ project/
   regression_analysis/   regression modelling
   machine_learning/      model building and evaluation
 ```
+
+**Cyclistic-Bike-Share** holds its README, the BigQuery query in `sql/`, a 1,669-row sample of the dataset that query produces in `data/`, the workbook's tabs, worksheets and calculated fields written out in `tableau/`, and the deck and executive summary in `docs/`.
+
+**Google-Fiber-Repeat-Calls** holds its README, the union query in `sql/`, the full 1,350-row dataset in `data/`, the Tableau workbook itself in `tableau/`, and the deck and executive summary in `docs/`.
 
 **Spotify** holds the working files: the Power BI report, the Excel workbook, the presentation, and the three CSVs the analysis was built on.
 
