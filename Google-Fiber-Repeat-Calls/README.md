@@ -59,9 +59,12 @@ Google-Fiber-Repeat-Calls/
 ├── data/
 │   └── union_market.csv               the analysis-ready dataset, 1,350 rows
 ├── docs/
-│   ├── README.md                      index of the two documents
+│   ├── README.md                      index of the five documents
+│   ├── google-fiber-presentation.pdf  the 16-slide stakeholder deck
 │   ├── executive-summary.pdf          the project in one document
-│   └── google-fiber-presentation.pdf  the 16-slide stakeholder deck
+│   ├── stakeholder-requirements.pdf   the five stakeholders and six requirements
+│   ├── project-requirements.pdf       purpose, success criteria, roll-out
+│   └── strategy-document.pdf          access, scope, and a spec for each chart
 ├── sql/
 │   └── extraction_code.sql            the BigQuery query that builds the dataset
 └── tableau/
@@ -71,5 +74,5 @@ Google-Fiber-Repeat-Calls/
 ## Notes
 
 - The workbook opens in Tableau Desktop with its two connections pointed at [`data/union_market.csv`](data/union_market.csv). The packaged `.twbx` with the extracts embedded is delivered separately.
-- The planning documents that set the scope before the build (stakeholder requirements, project requirements, strategy document) are in the standalone Google Fiber repository, not here.
+- The planning documents that set the scope before the build (stakeholder requirements, project requirements, strategy document) are in `docs/` beside the deck and the executive summary.
 - Fictional, anonymised data supplied with the Google Business Intelligence Certificate case.
