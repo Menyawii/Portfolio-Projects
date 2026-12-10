@@ -1,0 +1,2265 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1204.1727                               -->
+<workbook original-version='18.1' source-build='2022.4.0 (20224.22.1117.1841)' source-platform='win' version='18.1' xml:base='https://prod-dataplane26-vizportal.cp-containerization-core-contai.svc.mesh.sfdc.net:8080' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar?rev=1.0' id='GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Data 2' inline='true' name='federated.1pz2zqp0or2pi01gfy5dn0v62jia' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4)' name='textscan.0dxzzvj0zayjif17vkxt21oy0xcm'>
+            <connection class='textscan' directory='/Users/patricklau/Downloads' workgroup-auth-mode='as-is' />
+          </named-connection>
+          <named-connection caption='market_1' name='textscan.0u7dbmj1p4j9p712sa9gj01ye4tg'>
+            <connection class='textscan' directory='/Users/patricklau/Downloads' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0dxzzvj0zayjif17vkxt21oy0xcm' name='Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv' table='[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4)#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='date_created' ordinal='0' />
+            <column datatype='integer' name='contacts_n' ordinal='1' />
+            <column datatype='integer' name='contacts_n_1' ordinal='2' />
+            <column datatype='integer' name='contacts_n_2' ordinal='3' />
+            <column datatype='integer' name='contacts_n_3' ordinal='4' />
+            <column datatype='integer' name='contacts_n_4' ordinal='5' />
+            <column datatype='integer' name='contacts_n_5' ordinal='6' />
+            <column datatype='integer' name='contacts_n_6' ordinal='7' />
+            <column datatype='integer' name='contacts_n_7' ordinal='8' />
+            <column datatype='string' name='new_type' ordinal='9' />
+            <column datatype='string' name='new_market' ordinal='10' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_created</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[date_created]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>date_created</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>contacts_n</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_1]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>contacts_n_1</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_2</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_2]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>contacts_n_2</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_3</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_3]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>contacts_n_3</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_4</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_4]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>contacts_n_4</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_5</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_5]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>contacts_n_5</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_6</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_6]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>contacts_n_6</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_7</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_7]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>contacts_n_7</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>new_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[new_type]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>new_type</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>new_market</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[new_market]</local-name>
+            <parent-name>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv]</parent-name>
+            <remote-alias>new_market</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Data' datatype='table' name='[__tableau_internal_object_id__].[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4]' role='measure' type='quantitative' />
+      <column caption='Day 0' datatype='integer' name='[contacts_n]' role='measure' type='quantitative' />
+      <column caption='Day 1' datatype='integer' name='[contacts_n_1]' role='measure' type='quantitative' />
+      <column caption='Day 2' datatype='integer' name='[contacts_n_2]' role='measure' type='quantitative' />
+      <column caption='Day 3' datatype='integer' name='[contacts_n_3]' role='measure' type='quantitative' />
+      <column caption='Day 4' datatype='integer' name='[contacts_n_4]' role='measure' type='quantitative' />
+      <column caption='Day 5' datatype='integer' name='[contacts_n_5]' role='measure' type='quantitative' />
+      <column caption='Day 6' datatype='integer' name='[contacts_n_6]' role='measure' type='quantitative' />
+      <column caption='Day 7' datatype='integer' name='[contacts_n_7]' role='measure' type='quantitative' />
+      <column caption='Call Date' datatype='date' name='[date_created]' role='dimension' type='ordinal' />
+      <column caption='Market' datatype='string' name='[new_market]' role='dimension' type='nominal' />
+      <column caption='Call Type' datatype='string' name='[new_type]' role='dimension' type='nominal' />
+      <column-instance column='[new_market]' derivation='None' name='[none:new_market:nk]' pivot='key' type='nominal' />
+      <column-instance column='[new_type]' derivation='None' name='[none:new_type:nk]' pivot='key' type='nominal' />
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcrk:sum:contacts_n:qk]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='Rows' rank-options='Competition,Ascending' type='PctRank' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:14]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='Pane' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:15]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='Table' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:17]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='CellInPane' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:2]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='ColumnInPane' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:4]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='RowInPane' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='Rows' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n_1]' derivation='Sum' name='[pcto:sum:contacts_n_1:qk:2]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='RowInPane' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n_1]' derivation='Sum' name='[pcto:sum:contacts_n_1:qk:4]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='Pane' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n_1]' derivation='Sum' name='[pcto:sum:contacts_n_1:qk]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='Rows' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[sum:contacts_n:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_1]' derivation='Sum' name='[sum:contacts_n_1:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_2]' derivation='Sum' name='[sum:contacts_n_2:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_3]' derivation='Sum' name='[sum:contacts_n_3:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_4]' derivation='Sum' name='[sum:contacts_n_4:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_5]' derivation='Sum' name='[sum:contacts_n_5:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_6]' derivation='Sum' name='[sum:contacts_n_6:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_7]' derivation='Sum' name='[sum:contacts_n_7:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[date_created]' derivation='Weekday' name='[wd:date_created:ok]' pivot='key' type='ordinal' />
+      <extract count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/tableau-temp/TEMP_18kenag1au9scp1flc5u717e6gmt.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='01/30/2023 01:48:30 AM' updated-database='/var/folders/m7/dr1pnd5s5qg5v53fzt4fp7mc005pvb/T/tableau-temp/#TableauTemp_0w9j4l7040j9nh1c7odeo1hrzfi0.hyper'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>date_created</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[date_created]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date_created</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>90</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>206</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_1]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_1</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>41</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_2</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_2]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_2</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>29</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_3</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_3]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_3</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_4</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_4]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_4</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_5</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_5]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_5</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_6</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_6]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_6</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>16</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_7</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_7]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_7</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>new_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[new_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>new_type</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>new_market</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[new_market]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>new_market</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:new_market:nk]' palette='cyclic_10_0' type='palette'>
+            <map to='#1ba3c6'>
+              <bucket>&quot;market_1&quot;</bucket>
+            </map>
+            <map to='#4f7cba'>
+              <bucket>&quot;market_3&quot;</bucket>
+            </map>
+            <map to='#f88113'>
+              <bucket>&quot;market_2&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:new_type:nk]' palette='color_blind_10_0' type='palette'>
+            <map to='#1170aa'>
+              <bucket>&quot;type_1&quot;</bucket>
+            </map>
+            <map to='#57606c'>
+              <bucket>&quot;type_4&quot;</bucket>
+            </map>
+            <map to='#5fa2ce'>
+              <bucket>&quot;type_5&quot;</bucket>
+            </map>
+            <map to='#a3acb9'>
+              <bucket>&quot;type_3&quot;</bucket>
+            </map>
+            <map to='#fc7d0b'>
+              <bucket>&quot;type_2&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' palette='color_blind_10_0' type='palette'>
+            <map to='#1170aa'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[sum:contacts_n:qk]&quot;</bucket>
+            </map>
+            <map to='#1ba3c6'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcrk:sum:contacts_n:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcto:sum:contacts_n:qk:14]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcto:sum:contacts_n:qk:15]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcto:sum:contacts_n:qk:17]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcto:sum:contacts_n:qk:2]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcto:sum:contacts_n:qk:4]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcto:sum:contacts_n:qk]&quot;</bucket>
+            </map>
+            <map to='#57606c'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[sum:contacts_n_3:qk]&quot;</bucket>
+            </map>
+            <map to='#5fa2ce'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[sum:contacts_n_4:qk]&quot;</bucket>
+            </map>
+            <map to='#7b848f'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[sum:contacts_n_6:qk]&quot;</bucket>
+            </map>
+            <map to='#a3acb9'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[sum:contacts_n_2:qk]&quot;</bucket>
+            </map>
+            <map to='#a3cce9'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[sum:contacts_n_7:qk]&quot;</bucket>
+            </map>
+            <map to='#c85200'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[sum:contacts_n_5:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcto:sum:contacts_n_1:qk:2]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcto:sum:contacts_n_1:qk:4]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[pcto:sum:contacts_n_1:qk]&quot;</bucket>
+            </map>
+            <map to='#fc7d0b'>
+              <bucket>&quot;[federated.1pz2zqp0or2pi01gfy5dn0v62jia].[sum:contacts_n_1:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[wd:date_created:ok]' palette='color_blind_10_0' type='palette'>
+            <map to='#1170aa'>
+              <bucket>1</bucket>
+            </map>
+            <map to='#57606c'>
+              <bucket>4</bucket>
+            </map>
+            <map to='#5fa2ce'>
+              <bucket>5</bucket>
+            </map>
+            <map to='#7b848f'>
+              <bucket>7</bucket>
+            </map>
+            <map to='#a3acb9'>
+              <bucket>3</bucket>
+            </map>
+            <map to='#c85200'>
+              <bucket>6</bucket>
+            </map>
+            <map to='#fc7d0b'>
+              <bucket>2</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Data' id='Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv_148BE9640DF3400F95C0FBAEF98E85D4'>
+            <properties context=''>
+              <relation connection='textscan.0dxzzvj0zayjif17vkxt21oy0xcm' name='Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4).csv' table='[Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4) - Untitled Script_20230112-124018 (script_fb._b1e681_6357_47d4_9981_97d7d89e13a4)#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='date_created' ordinal='0' />
+                  <column datatype='integer' name='contacts_n' ordinal='1' />
+                  <column datatype='integer' name='contacts_n_1' ordinal='2' />
+                  <column datatype='integer' name='contacts_n_2' ordinal='3' />
+                  <column datatype='integer' name='contacts_n_3' ordinal='4' />
+                  <column datatype='integer' name='contacts_n_4' ordinal='5' />
+                  <column datatype='integer' name='contacts_n_5' ordinal='6' />
+                  <column datatype='integer' name='contacts_n_6' ordinal='7' />
+                  <column datatype='integer' name='contacts_n_7' ordinal='8' />
+                  <column datatype='string' name='new_type' ordinal='9' />
+                  <column datatype='string' name='new_market' ordinal='10' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Data' inline='true' name='federated.1a96bgt1987kld1a5dhlp0cknrr2' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='market_1' name='textscan.0ovk0141xh0jkm16ho1xb07imqwn'>
+            <connection class='textscan' directory='/Users/patricklau/Downloads' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation all='true' name='market_1.csv+' type='union'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='date' name='date_created' />
+            <column datatype='integer' name='contacts_n' />
+            <column datatype='integer' name='contacts_n_1' />
+            <column datatype='integer' name='contacts_n_2' />
+            <column datatype='integer' name='contacts_n_3' />
+            <column datatype='integer' name='contacts_n_4' />
+            <column datatype='integer' name='contacts_n_5' />
+            <column datatype='integer' name='contacts_n_6' />
+            <column datatype='integer' name='contacts_n_7' />
+            <column datatype='string' name='new_type' />
+            <column datatype='string' name='new_market' />
+            <column datatype='string' name='Table Name' />
+          </columns>
+          <relation connection='textscan.0ovk0141xh0jkm16ho1xb07imqwn' name='market_1.csv' table='[market_1#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='date' name='date_created' ordinal='0' />
+              <column datatype='integer' name='contacts_n' ordinal='1' />
+              <column datatype='integer' name='contacts_n_1' ordinal='2' />
+              <column datatype='integer' name='contacts_n_2' ordinal='3' />
+              <column datatype='integer' name='contacts_n_3' ordinal='4' />
+              <column datatype='integer' name='contacts_n_4' ordinal='5' />
+              <column datatype='integer' name='contacts_n_5' ordinal='6' />
+              <column datatype='integer' name='contacts_n_6' ordinal='7' />
+              <column datatype='integer' name='contacts_n_7' ordinal='8' />
+              <column datatype='string' name='new_type' ordinal='9' />
+              <column datatype='string' name='new_market' ordinal='10' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0ovk0141xh0jkm16ho1xb07imqwn' name='market_2.csv' table='[market_2#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='date' name='date_created' ordinal='0' />
+              <column datatype='integer' name='contacts_n' ordinal='1' />
+              <column datatype='integer' name='contacts_n_1' ordinal='2' />
+              <column datatype='integer' name='contacts_n_2' ordinal='3' />
+              <column datatype='integer' name='contacts_n_3' ordinal='4' />
+              <column datatype='integer' name='contacts_n_4' ordinal='5' />
+              <column datatype='integer' name='contacts_n_5' ordinal='6' />
+              <column datatype='integer' name='contacts_n_6' ordinal='7' />
+              <column datatype='integer' name='contacts_n_7' ordinal='8' />
+              <column datatype='string' name='new_type' ordinal='9' />
+              <column datatype='string' name='new_market' ordinal='10' />
+            </columns>
+          </relation>
+          <relation connection='textscan.0ovk0141xh0jkm16ho1xb07imqwn' name='market_3.csv' table='[market_3#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='date' name='date_created' ordinal='0' />
+              <column datatype='integer' name='contacts_n' ordinal='1' />
+              <column datatype='integer' name='contacts_n_1' ordinal='2' />
+              <column datatype='integer' name='contacts_n_2' ordinal='3' />
+              <column datatype='integer' name='contacts_n_3' ordinal='4' />
+              <column datatype='integer' name='contacts_n_4' ordinal='5' />
+              <column datatype='integer' name='contacts_n_5' ordinal='6' />
+              <column datatype='integer' name='contacts_n_6' ordinal='7' />
+              <column datatype='integer' name='contacts_n_7' ordinal='8' />
+              <column datatype='string' name='new_type' ordinal='9' />
+              <column datatype='string' name='new_market' ordinal='10' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date_created</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[date_created]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>date_created</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>contacts_n</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_1]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>contacts_n_1</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_2</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_2]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>contacts_n_2</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_3</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_3]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>contacts_n_3</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_4</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_4]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>contacts_n_4</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_5</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_5]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>contacts_n_5</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_6</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_6]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>contacts_n_6</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contacts_n_7</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[contacts_n_7]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>contacts_n_7</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>new_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[new_type]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>new_type</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>new_market</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[new_market]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>new_market</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Table Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Table Name]</local-name>
+            <parent-name>[market_1.csv+]</parent-name>
+            <remote-alias>Table Name</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='market_1.csv' datatype='table' name='[__tableau_internal_object_id__].[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]' role='measure' type='quantitative' />
+      <column caption='Contacts N' datatype='integer' name='[contacts_n]' role='measure' type='quantitative' />
+      <column caption='Contacts N 1' datatype='integer' name='[contacts_n_1]' role='measure' type='quantitative' />
+      <column caption='Contacts N 2' datatype='integer' name='[contacts_n_2]' role='measure' type='quantitative' />
+      <column caption='Contacts N 3' datatype='integer' name='[contacts_n_3]' role='measure' type='quantitative' />
+      <column caption='Contacts N 4' datatype='integer' name='[contacts_n_4]' role='measure' type='quantitative' />
+      <column caption='Contacts N 5' datatype='integer' name='[contacts_n_5]' role='measure' type='quantitative' />
+      <column caption='Contacts N 6' datatype='integer' name='[contacts_n_6]' role='measure' type='quantitative' />
+      <column caption='Contacts N 7' datatype='integer' name='[contacts_n_7]' role='measure' type='quantitative' />
+      <column caption='Date Created' datatype='date' name='[date_created]' role='dimension' type='ordinal' />
+      <column caption='New Market' datatype='string' name='[new_market]' role='dimension' type='nominal' />
+      <column caption='New Type' datatype='string' name='[new_type]' role='dimension' type='nominal' />
+      <column-instance column='[new_type]' derivation='None' name='[none:new_type:nk]' pivot='key' type='nominal' />
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:14]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='Pane' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:2]' pivot='key' type='quantitative'>
+        <table-calc ordering-field='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]' ordering-type='Field' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:4]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='RowInPane' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='Rows' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n_1]' derivation='Sum' name='[pcto:sum:contacts_n_1:qk:4]' pivot='key' type='quantitative'>
+        <table-calc ordering-type='Pane' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n_1]' derivation='Sum' name='[pcto:sum:contacts_n_1:qk]' pivot='key' type='quantitative'>
+        <table-calc ordering-field='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]' ordering-type='Field' type='PctTotal' />
+      </column-instance>
+      <column-instance column='[contacts_n]' derivation='Sum' name='[sum:contacts_n:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_1]' derivation='Sum' name='[sum:contacts_n_1:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_2]' derivation='Sum' name='[sum:contacts_n_2:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_3]' derivation='Sum' name='[sum:contacts_n_3:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_4]' derivation='Sum' name='[sum:contacts_n_4:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_5]' derivation='Sum' name='[sum:contacts_n_5:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_6]' derivation='Sum' name='[sum:contacts_n_6:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[contacts_n_7]' derivation='Sum' name='[sum:contacts_n_7:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[date_created]' derivation='Weekday' name='[wd:date_created:ok]' pivot='key' type='ordinal' />
+      <extract count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/tableau-temp/TEMP_1u3hxcu0t1e4k1135lo26111yd0y.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='01/30/2023 01:49:46 AM' updated-database='/var/folders/m7/dr1pnd5s5qg5v53fzt4fp7mc005pvb/T/tableau-temp/#TableauTemp_13b3zb00w5x8pn13iwq7p0wuykee.hyper'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>date_created</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[date_created]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date_created</remote-alias>
+              <ordinal>0</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>90</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n</remote-alias>
+              <ordinal>1</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>213</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_1]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_1</remote-alias>
+              <ordinal>2</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>43</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_2</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_2]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_2</remote-alias>
+              <ordinal>3</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_3</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_3]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_3</remote-alias>
+              <ordinal>4</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_4</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_4]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_4</remote-alias>
+              <ordinal>5</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_5</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_5]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_5</remote-alias>
+              <ordinal>6</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_6</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_6]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_6</remote-alias>
+              <ordinal>7</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>contacts_n_7</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[contacts_n_7]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>contacts_n_7</remote-alias>
+              <ordinal>8</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>21</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>new_type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[new_type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>new_type</remote-alias>
+              <ordinal>9</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>new_market</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[new_market]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>new_market</remote-alias>
+              <ordinal>10</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Table Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Table Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Table Name</remote-alias>
+              <ordinal>11</ordinal>
+              <family>market_1.csv+</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:new_type:nk]' palette='color_blind_10_0' type='palette'>
+            <map to='#1170aa'>
+              <bucket>&quot;type_1&quot;</bucket>
+            </map>
+            <map to='#57606c'>
+              <bucket>&quot;type_4&quot;</bucket>
+            </map>
+            <map to='#5fa2ce'>
+              <bucket>&quot;type_5&quot;</bucket>
+            </map>
+            <map to='#a3acb9'>
+              <bucket>&quot;type_3&quot;</bucket>
+            </map>
+            <map to='#fc7d0b'>
+              <bucket>&quot;type_2&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[:Measure Names]' palette='color_blind_10_0' type='palette'>
+            <map to='#1170aa'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n:qk]&quot;</bucket>
+            </map>
+            <map to='#1ba3c6'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcrk:sum:contacts_n:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:14]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:15]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:17]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:2]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:4]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk]&quot;</bucket>
+            </map>
+            <map to='#57606c'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_3:qk]&quot;</bucket>
+            </map>
+            <map to='#5fa2ce'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_4:qk]&quot;</bucket>
+            </map>
+            <map to='#7b848f'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_6:qk]&quot;</bucket>
+            </map>
+            <map to='#a3acb9'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_2:qk]&quot;</bucket>
+            </map>
+            <map to='#a3cce9'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_7:qk]&quot;</bucket>
+            </map>
+            <map to='#c85200'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_5:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n_1:qk:2]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n_1:qk:4]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n_1:qk]&quot;</bucket>
+            </map>
+            <map to='#fc7d0b'>
+              <bucket>&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_1:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[wd:date_created:ok]' palette='color_blind_10_0' type='palette'>
+            <map to='#1170aa'>
+              <bucket>1</bucket>
+            </map>
+            <map to='#57606c'>
+              <bucket>4</bucket>
+            </map>
+            <map to='#5fa2ce'>
+              <bucket>5</bucket>
+            </map>
+            <map to='#7b848f'>
+              <bucket>7</bucket>
+            </map>
+            <map to='#a3acb9'>
+              <bucket>3</bucket>
+            </map>
+            <map to='#c85200'>
+              <bucket>6</bucket>
+            </map>
+            <map to='#fc7d0b'>
+              <bucket>2</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='market_1.csv' id='market_1.csv_1D86DBA7BE784346BFE0E1F6E6A8E2AB'>
+            <properties context=''>
+              <relation all='true' name='market_1.csv+' type='union'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='date' name='date_created' />
+                  <column datatype='integer' name='contacts_n' />
+                  <column datatype='integer' name='contacts_n_1' />
+                  <column datatype='integer' name='contacts_n_2' />
+                  <column datatype='integer' name='contacts_n_3' />
+                  <column datatype='integer' name='contacts_n_4' />
+                  <column datatype='integer' name='contacts_n_5' />
+                  <column datatype='integer' name='contacts_n_6' />
+                  <column datatype='integer' name='contacts_n_7' />
+                  <column datatype='string' name='new_type' />
+                  <column datatype='string' name='new_market' />
+                  <column datatype='string' name='Table Name' />
+                </columns>
+                <relation connection='textscan.0ovk0141xh0jkm16ho1xb07imqwn' name='market_1.csv' table='[market_1#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                    <column datatype='date' name='date_created' ordinal='0' />
+                    <column datatype='integer' name='contacts_n' ordinal='1' />
+                    <column datatype='integer' name='contacts_n_1' ordinal='2' />
+                    <column datatype='integer' name='contacts_n_2' ordinal='3' />
+                    <column datatype='integer' name='contacts_n_3' ordinal='4' />
+                    <column datatype='integer' name='contacts_n_4' ordinal='5' />
+                    <column datatype='integer' name='contacts_n_5' ordinal='6' />
+                    <column datatype='integer' name='contacts_n_6' ordinal='7' />
+                    <column datatype='integer' name='contacts_n_7' ordinal='8' />
+                    <column datatype='string' name='new_type' ordinal='9' />
+                    <column datatype='string' name='new_market' ordinal='10' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0ovk0141xh0jkm16ho1xb07imqwn' name='market_2.csv' table='[market_2#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                    <column datatype='date' name='date_created' ordinal='0' />
+                    <column datatype='integer' name='contacts_n' ordinal='1' />
+                    <column datatype='integer' name='contacts_n_1' ordinal='2' />
+                    <column datatype='integer' name='contacts_n_2' ordinal='3' />
+                    <column datatype='integer' name='contacts_n_3' ordinal='4' />
+                    <column datatype='integer' name='contacts_n_4' ordinal='5' />
+                    <column datatype='integer' name='contacts_n_5' ordinal='6' />
+                    <column datatype='integer' name='contacts_n_6' ordinal='7' />
+                    <column datatype='integer' name='contacts_n_7' ordinal='8' />
+                    <column datatype='string' name='new_type' ordinal='9' />
+                    <column datatype='string' name='new_market' ordinal='10' />
+                  </columns>
+                </relation>
+                <relation connection='textscan.0ovk0141xh0jkm16ho1xb07imqwn' name='market_3.csv' table='[market_3#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                    <column datatype='date' name='date_created' ordinal='0' />
+                    <column datatype='integer' name='contacts_n' ordinal='1' />
+                    <column datatype='integer' name='contacts_n_1' ordinal='2' />
+                    <column datatype='integer' name='contacts_n_2' ordinal='3' />
+                    <column datatype='integer' name='contacts_n_3' ordinal='4' />
+                    <column datatype='integer' name='contacts_n_4' ordinal='5' />
+                    <column datatype='integer' name='contacts_n_5' ordinal='6' />
+                    <column datatype='integer' name='contacts_n_6' ordinal='7' />
+                    <column datatype='integer' name='contacts_n_7' ordinal='8' />
+                    <column datatype='string' name='new_type' ordinal='9' />
+                    <column datatype='string' name='new_market' ordinal='10' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='% Day 0 Repeats by Day of Week'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Day 0 Calls by Day of Week</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Day0RepeatsbyDayofWeek?rev=' id='73366593' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data' name='federated.1a96bgt1987kld1a5dhlp0cknrr2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a96bgt1987kld1a5dhlp0cknrr2'>
+            <column caption='Contacts N' datatype='integer' name='[contacts_n]' role='measure' type='quantitative' />
+            <column caption='Date Created' datatype='date' name='[date_created]' role='dimension' type='ordinal' />
+            <column-instance column='[date_created]' derivation='Month' name='[mn:date_created:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:4]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='RowInPane' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[date_created]' derivation='Weekday' name='[wd:date_created:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:4]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+            <encoding attr='size-bar' field='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[wd:date_created:ok]' />
+              <text column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok] * [federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:4])</rows>
+        <cols>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[wd:date_created:ok]</cols>
+      </table>
+      <simple-id uuid='{3DF37264-ED45-4419-97C8-4167A78A85B5}' />
+    </worksheet>
+    <worksheet name='% Day 0 by Market and Type'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Day 0 Calls by Market and Type across Q1</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Day0byMarketandType?rev=' id='73366594' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data' name='federated.1a96bgt1987kld1a5dhlp0cknrr2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a96bgt1987kld1a5dhlp0cknrr2'>
+            <column caption='Contacts N' datatype='integer' name='[contacts_n]' role='measure' type='quantitative' />
+            <column caption='Date Created' datatype='date' name='[date_created]' role='dimension' type='ordinal' />
+            <column-instance column='[date_created]' derivation='Month' name='[mn:date_created:ok]' pivot='key' type='ordinal' />
+            <column caption='New Market' datatype='string' name='[new_market]' role='dimension' type='nominal' />
+            <column caption='New Type' datatype='string' name='[new_type]' role='dimension' type='nominal' />
+            <column-instance column='[new_market]' derivation='None' name='[none:new_market:nk]' pivot='key' type='nominal' />
+            <column-instance column='[new_type]' derivation='None' name='[none:new_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[contacts_n]' derivation='Sum' name='[pcto:sum:contacts_n:qk:14]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Pane' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:14]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]' />
+              <text column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:14]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok] * [federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n:qk:14])</rows>
+        <cols>([federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk] / [federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk])</cols>
+      </table>
+      <simple-id uuid='{99289069-3471-4FA8-A3A4-F92ACE6CE899}' />
+    </worksheet>
+    <worksheet name='% Day 1 by Market and Type'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>First Repeat Call by Market and Type across Q1</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Day1byMarketandType?rev=' id='73366595' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data' name='federated.1a96bgt1987kld1a5dhlp0cknrr2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a96bgt1987kld1a5dhlp0cknrr2'>
+            <column caption='Contacts N 1' datatype='integer' name='[contacts_n_1]' role='measure' type='quantitative' />
+            <column caption='Date Created' datatype='date' name='[date_created]' role='dimension' type='ordinal' />
+            <column-instance column='[date_created]' derivation='Month' name='[mn:date_created:ok]' pivot='key' type='ordinal' />
+            <column caption='New Market' datatype='string' name='[new_market]' role='dimension' type='nominal' />
+            <column caption='New Type' datatype='string' name='[new_type]' role='dimension' type='nominal' />
+            <column-instance column='[new_market]' derivation='None' name='[none:new_market:nk]' pivot='key' type='nominal' />
+            <column-instance column='[new_type]' derivation='None' name='[none:new_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[contacts_n_1]' derivation='Sum' name='[pcto:sum:contacts_n_1:qk:4]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Pane' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]' />
+              <text column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n_1:qk:4]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok] * [federated.1a96bgt1987kld1a5dhlp0cknrr2].[pcto:sum:contacts_n_1:qk:4])</rows>
+        <cols>([federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk] / [federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk])</cols>
+      </table>
+      <simple-id uuid='{7F169045-D524-43C2-A988-E1B38306A9B1}' />
+    </worksheet>
+    <worksheet name='Day 1 - Graph - Market and Type'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Market and Type for First Repeat Calls</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Day1-Graph-MarketandType?rev=' id='73366591' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data' name='federated.1a96bgt1987kld1a5dhlp0cknrr2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a96bgt1987kld1a5dhlp0cknrr2'>
+            <column caption='Contacts N 1' datatype='integer' name='[contacts_n_1]' role='measure' type='quantitative' />
+            <column caption='New Market' datatype='string' name='[new_market]' role='dimension' type='nominal' />
+            <column caption='New Type' datatype='string' name='[new_type]' role='dimension' type='nominal' />
+            <column-instance column='[new_market]' derivation='None' name='[none:new_market:nk]' pivot='key' type='nominal' />
+            <column-instance column='[new_type]' derivation='None' name='[none:new_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[contacts_n_1]' derivation='Sum' name='[sum:contacts_n_1:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_1:qk]</rows>
+        <cols>([federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk] / [federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk])</cols>
+      </table>
+      <simple-id uuid='{635FA461-55E0-4960-977A-5A388AEF52F4}' />
+    </worksheet>
+    <worksheet name='Repeats by Month'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/RepeatsbyMonth?rev=' id='73366592' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data' name='federated.1a96bgt1987kld1a5dhlp0cknrr2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a96bgt1987kld1a5dhlp0cknrr2'>
+            <column caption='Contacts N' datatype='integer' name='[contacts_n]' role='measure' type='quantitative' />
+            <column caption='Contacts N 1' datatype='integer' name='[contacts_n_1]' role='measure' type='quantitative' />
+            <column caption='Contacts N 2' datatype='integer' name='[contacts_n_2]' role='measure' type='quantitative' />
+            <column caption='Contacts N 3' datatype='integer' name='[contacts_n_3]' role='measure' type='quantitative' />
+            <column caption='Contacts N 4' datatype='integer' name='[contacts_n_4]' role='measure' type='quantitative' />
+            <column caption='Contacts N 5' datatype='integer' name='[contacts_n_5]' role='measure' type='quantitative' />
+            <column caption='Contacts N 6' datatype='integer' name='[contacts_n_6]' role='measure' type='quantitative' />
+            <column caption='Contacts N 7' datatype='integer' name='[contacts_n_7]' role='measure' type='quantitative' />
+            <column caption='Date Created' datatype='date' name='[date_created]' role='dimension' type='ordinal' />
+            <column-instance column='[date_created]' derivation='Month' name='[mn:date_created:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[date_created]' derivation='Quarter' name='[qr:date_created:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[contacts_n]' derivation='Sum' name='[sum:contacts_n:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_1]' derivation='Sum' name='[sum:contacts_n_1:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_2]' derivation='Sum' name='[sum:contacts_n_2:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_3]' derivation='Sum' name='[sum:contacts_n_3:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_4]' derivation='Sum' name='[sum:contacts_n_4:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_5]' derivation='Sum' name='[sum:contacts_n_5:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_6]' derivation='Sum' name='[sum:contacts_n_6:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_7]' derivation='Sum' name='[sum:contacts_n_7:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_1:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_2:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_3:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_4:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_5:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_6:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_7:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n:qk]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]' />
+              <text column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[Multiple Values]</rows>
+        <cols>([federated.1a96bgt1987kld1a5dhlp0cknrr2].[qr:date_created:ok] / ([federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok] / [federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]))</cols>
+      </table>
+      <simple-id uuid='{DA04A34F-FF78-4E3B-B71A-DB449D8D5B71}' />
+    </worksheet>
+    <worksheet name='Table'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Repeat Calls by First Call Date</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Table?rev=' id='73366589' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data' name='federated.1a96bgt1987kld1a5dhlp0cknrr2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a96bgt1987kld1a5dhlp0cknrr2'>
+            <column caption='Contacts N' datatype='integer' name='[contacts_n]' role='measure' type='quantitative' />
+            <column caption='Contacts N 1' datatype='integer' name='[contacts_n_1]' role='measure' type='quantitative' />
+            <column caption='Contacts N 2' datatype='integer' name='[contacts_n_2]' role='measure' type='quantitative' />
+            <column caption='Contacts N 3' datatype='integer' name='[contacts_n_3]' role='measure' type='quantitative' />
+            <column caption='Contacts N 4' datatype='integer' name='[contacts_n_4]' role='measure' type='quantitative' />
+            <column caption='Contacts N 5' datatype='integer' name='[contacts_n_5]' role='measure' type='quantitative' />
+            <column caption='Contacts N 6' datatype='integer' name='[contacts_n_6]' role='measure' type='quantitative' />
+            <column caption='Contacts N 7' datatype='integer' name='[contacts_n_7]' role='measure' type='quantitative' />
+            <column caption='Date Created' datatype='date' name='[date_created]' role='dimension' type='ordinal' />
+            <column-instance column='[contacts_n]' derivation='Sum' name='[sum:contacts_n:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_1]' derivation='Sum' name='[sum:contacts_n_1:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_2]' derivation='Sum' name='[sum:contacts_n_2:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_3]' derivation='Sum' name='[sum:contacts_n_3:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_4]' derivation='Sum' name='[sum:contacts_n_4:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_5]' derivation='Sum' name='[sum:contacts_n_5:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_6]' derivation='Sum' name='[sum:contacts_n_6:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_7]' derivation='Sum' name='[sum:contacts_n_7:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[date_created]' derivation='Day-Trunc' name='[tdy:date_created:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_1:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_2:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_3:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_4:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_5:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_6:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_7:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n:qk]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[tdy:date_created:ok]</rows>
+        <cols>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{D5D33FB9-1ADB-4491-846A-DBE781578585}' />
+    </worksheet>
+    <worksheet name='Table - Market and Type'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>Calls by Market and Type</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Table-MarketandType?rev=' id='73366590' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Data' name='federated.1a96bgt1987kld1a5dhlp0cknrr2' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1a96bgt1987kld1a5dhlp0cknrr2'>
+            <column caption='Contacts N' datatype='integer' name='[contacts_n]' role='measure' type='quantitative' />
+            <column caption='Contacts N 1' datatype='integer' name='[contacts_n_1]' role='measure' type='quantitative' />
+            <column caption='Contacts N 2' datatype='integer' name='[contacts_n_2]' role='measure' type='quantitative' />
+            <column caption='Contacts N 3' datatype='integer' name='[contacts_n_3]' role='measure' type='quantitative' />
+            <column caption='Contacts N 4' datatype='integer' name='[contacts_n_4]' role='measure' type='quantitative' />
+            <column caption='Contacts N 5' datatype='integer' name='[contacts_n_5]' role='measure' type='quantitative' />
+            <column caption='Contacts N 6' datatype='integer' name='[contacts_n_6]' role='measure' type='quantitative' />
+            <column caption='Contacts N 7' datatype='integer' name='[contacts_n_7]' role='measure' type='quantitative' />
+            <column caption='New Market' datatype='string' name='[new_market]' role='dimension' type='nominal' />
+            <column caption='New Type' datatype='string' name='[new_type]' role='dimension' type='nominal' />
+            <column-instance column='[new_market]' derivation='None' name='[none:new_market:nk]' pivot='key' type='nominal' />
+            <column-instance column='[new_type]' derivation='None' name='[none:new_type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[contacts_n]' derivation='Sum' name='[sum:contacts_n:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_1]' derivation='Sum' name='[sum:contacts_n_1:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_2]' derivation='Sum' name='[sum:contacts_n_2:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_3]' derivation='Sum' name='[sum:contacts_n_3:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_4]' derivation='Sum' name='[sum:contacts_n_4:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_5]' derivation='Sum' name='[sum:contacts_n_5:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_6]' derivation='Sum' name='[sum:contacts_n_6:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[contacts_n_7]' derivation='Sum' name='[sum:contacts_n_7:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_1:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_2:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_3:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_4:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_5:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_6:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n_7:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='mark'>
+            <encoding attr='size-bar' field='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[sum:contacts_n:qk]' field-type='quantitative' max-size='1' min-size='0.005' type='centersize' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[Multiple Values]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows total='true'>([federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk] / [federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk])</rows>
+        <cols total='true'>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</cols>
+        <subtotals>
+          <column>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk]</column>
+        </subtotals>
+      </table>
+      <simple-id uuid='{778802AE-B3B5-44F6-B082-B77EB58F07F0}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Dashboard1?rev=' id='73366585' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='49070' id='3' name='Table' w='97538' x='1231' y='930'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='49070' id='5' name='Table - Market and Type' w='97538' x='1231' y='50000'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='31' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98140' id='30' param='vert' type-v2='layout-flow' w='97538' x='1231' y='930'>
+                <zone fixed-size='280' h='49070' id='3' is-fixed='true' name='Table' w='97538' x='1231' y='930'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49070' id='5' is-fixed='true' name='Table - Market and Type' w='97538' x='1231' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{BD11CD56-2A32-498D-9132-A0394EEC93E4}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 2'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Dashboard2?rev=' id='73366586' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98140' id='7' param='horz' type-v2='layout-flow' w='97538' x='1231' y='930'>
+            <zone h='98140' id='5' type-v2='layout-basic' w='97538' x='1231' y='930'>
+              <zone h='49070' id='3' name='Day 1 - Graph - Market and Type' w='97538' x='1231' y='930'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='49070' id='9' name='Repeats by Month' w='97538' x='1231' y='50000'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='35' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='34' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
+                <zone fixed-size='280' h='49070' id='3' is-fixed='true' name='Day 1 - Graph - Market and Type' w='97538' x='1231' y='930'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49070' id='9' is-fixed='true' name='Repeats by Month' w='97538' x='1231' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{8C06F800-5349-4047-B8DB-B00127A0CCEC}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 3'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Dashboard3?rev=' id='73366587' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='49070' id='7' param='horz' type-v2='layout-flow' w='97538' x='1231' y='930'>
+            <zone h='49070' id='5' type-v2='layout-basic' w='97538' x='1231' y='930'>
+              <zone h='49070' id='3' name='Repeats by Month' w='97538' x='1231' y='930'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='49070' id='9' name='% Day 0 Repeats by Day of Week' w='97538' x='1231' y='50000'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='35' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='34' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
+                <zone fixed-size='280' h='49070' id='3' is-fixed='true' name='Repeats by Month' w='97538' x='1231' y='930'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49070' id='9' is-fixed='true' name='% Day 0 Repeats by Day of Week' w='97538' x='1231' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{CD8A5A8F-F42A-4AE7-8706-7AC4C9809212}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 4'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/Dashboard4?rev=' id='73366588' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='49070' id='7' param='horz' type-v2='layout-flow' w='97538' x='1231' y='930'>
+            <zone h='49070' id='5' type-v2='layout-basic' w='97538' x='1231' y='930'>
+              <zone h='49070' id='3' name='% Day 0 by Market and Type' w='97538' x='1231' y='930'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='49070' id='9' name='% Day 1 by Market and Type' w='97538' x='1231' y='50000'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='35' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='84000' id='34' param='vert' type-v2='layout-flow' w='84000' x='8000' y='8000'>
+                <zone fixed-size='280' h='49070' id='3' is-fixed='true' name='% Day 0 by Market and Type' w='97538' x='1231' y='930'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49070' id='9' is-fixed='true' name='% Day 1 by Market and Type' w='97538' x='1231' y='50000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{BFEF69FA-0358-4674-8E0D-08090205E250}' />
+    </dashboard>
+    <dashboard name='Repeat Calls' type='storyboard'>
+      <repository-location derived-from='https://public.tableau.com/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar/RepeatCalls?rev=' id='73366584' path='/workbooks/GoogleBusinessIntelligenceCertificateGoogleFiberExemplar' revision='' />
+      <style />
+      <size maxheight='964' maxwidth='1016' minheight='964' minwidth='1016' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98340' id='1' param='vert' removable='false' type-v2='layout-flow' w='98426' x='787' y='830'>
+            <zone h='3423' id='3' type-v2='title' w='98426' x='787' y='830' />
+            <zone h='10477' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='98426' x='787' y='4253' />
+            <zone h='84440' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='98426' x='787' y='14730'>
+              <flipboard active-id='5' nav-type='caption' show-nav-arrows='true'>
+                <story-points>
+                  <story-point caption='Repeats by Month' captured-sheet='Dashboard 3' id='5' />
+                  <story-point caption='Table' captured-sheet='Dashboard 1' id='3' />
+                  <story-point caption='Day 1 Calls by Market' captured-sheet='Dashboard 2' id='4' />
+                  <story-point caption='Day 0 and Day 1 Calls' captured-sheet='Dashboard 4' id='6' />
+                </story-points>
+              </flipboard>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{0F9D5768-B88F-4DA6-B1D7-B44C4C86E27F}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='51'>
+    <window class='dashboard' maximized='true' name='Repeat Calls'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{9863B7C6-6FA4-49F1-82FC-182EFB7200E2}' />
+    </window>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Table' />
+        <viewpoint name='Table - Market and Type' />
+      </viewpoints>
+      <active id='5' />
+      <simple-id uuid='{D7D3292F-43BA-47B3-9B6D-93C5C293ACD5}' />
+    </window>
+    <window class='dashboard' name='Dashboard 2'>
+      <viewpoints>
+        <viewpoint name='Day 1 - Graph - Market and Type'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Repeats by Month'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{A8538455-3582-499D-BC0D-B725EAE5BDC8}' />
+    </window>
+    <window class='dashboard' name='Dashboard 3'>
+      <viewpoints>
+        <viewpoint name='% Day 0 Repeats by Day of Week'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Repeats by Month'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{FE78172C-8C2F-4C0F-AC22-95BED01C9362}' />
+    </window>
+    <window class='dashboard' name='Dashboard 4'>
+      <viewpoints>
+        <viewpoint name='% Day 0 by Market and Type'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='% Day 1 by Market and Type'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{A05F9FAC-64FA-4CAF-A0EA-B89DDCC3DCF6}' />
+    </window>
+    <window class='worksheet' name='Table'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[dy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[tdy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[yr:date_created:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C5C1F882-0412-402D-9ED5-421CA6F6C546}' />
+    </window>
+    <window class='worksheet' name='Table - Market and Type'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[dy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[tdy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[yr:date_created:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{AD28C862-8A44-416A-9F07-A6BC1DEF3210}' />
+    </window>
+    <window class='worksheet' name='Day 1 - Graph - Market and Type'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[dy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[qr:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[tdy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[wd:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[yr:date_created:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{D68EB5C1-309D-4D0C-9681-9AFE1EA05D6F}' />
+    </window>
+    <window class='worksheet' name='Repeats by Month'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[dy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[qr:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[tdy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[yr:date_created:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{8D4EE44F-6CB2-4A24-85DC-050B382CF031}' />
+    </window>
+    <window class='worksheet' name='% Day 0 Repeats by Day of Week'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='4' param='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[wd:date_created:ok]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[dy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[qr:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[tdy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[wd:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[yr:date_created:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{1BF0AAFB-F50F-4D89-926E-28A035DFDC40}' />
+    </window>
+    <window class='worksheet' name='% Day 0 by Market and Type'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='4' param='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[dy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[qr:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[tdy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[wd:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[yr:date_created:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BFD5F6AE-5065-4CDD-B50A-C18F5B3B5B34}' />
+    </window>
+    <window class='worksheet' name='% Day 1 by Market and Type'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[:Measure Names]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[dy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[mn:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_market:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[none:new_type:nk]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[qr:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[tdy:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[wd:date_created:ok]</field>
+            <field>[federated.1a96bgt1987kld1a5dhlp0cknrr2].[yr:date_created:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{7D4EB768-20F2-42BF-B878-CE41C5D4229C}' />
+    </window>
+  </windows>
+</workbook>
