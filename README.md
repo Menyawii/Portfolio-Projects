@@ -26,7 +26,7 @@ Spotify streaming data across songs, artists and monthly listeners, built into t
 A Power BI report on the Data Professional Survey, 630 respondents. It covers what the data roles pay, which languages people actually use, and how they rate their pay against their work-life balance. Published to the web so it opens without a Power BI account.
 
 ### Sales Performance
-A Power BI report on two years of retail orders across five Romanian cities, built around three questions: which category carries the revenue, when in the week the sales land, and where returns are eating into them. Three pages, published to the web.
+A Power BI report on two years of retail orders across five Romanian cities, built around three questions: which category carries the revenue, when in the week the sales land, and where returns are eating into them. Three pages, published to the web. The `forecasting/` folder takes the same order data into Python and forecasts the next quarter's revenue, with a rolling-origin backtest of seven models and prediction intervals.
 
 ## Structure
 
@@ -50,7 +50,7 @@ project/
 
 **Spotify** holds the working files: the Power BI report, the Excel workbook, the presentation, and the three CSVs the analysis was built on.
 
-**Data Careers Survey** and **Sales Performance** are published dashboards. The folder holds the README with the findings and the link to the live report, which opens in a browser without Power BI installed.
+**Data Careers Survey** and **Sales Performance** are published dashboards. The folder holds the README with the findings and the link to the live report, which opens in a browser without Power BI installed. Sales Performance also carries a `forecasting/` subfolder: the notebook, its data and its write-up.
 
 ## Links
 
