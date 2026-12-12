@@ -35,3 +35,14 @@ Three pages, with a slicer rail down the left of each: time of day, region, a da
 - The first KPI card is titled "Total Profite"; the measure behind it is profit.
 - The hourly matrix stores its cells as conditional formatting, so the numbers are visible but the cell formatting carries most of the meaning.
 - Two product names appear on the product chart, televisions at $812K and air fryer at $765K, and the visual scrolls for the rest.
+
+## Forecasting
+
+The dashboard answers what happened. `forecasting/` answers the next question on the same order data, in Python: what will the next quarter's revenue be, and how wrong could that be?
+
+Seven models were compared on a rolling-origin backtest, nine monthly origins with a three-month horizon. The winner is simple exponential smoothing, and it wins because the series is a stable level rather than a trend or a season: the fitted smoothing weight is zero, so the forecast is the average with an honest interval around it.
+
+- Next quarter (Oct-Dec 2024): **$474,609**, 80% range $432,496 to $519,107.
+- Out of sample: **10.8% MAPE** across 27 backtested months, 9.0% on a six-month holdout.
+
+`forecasting/README.md` has the full write-up, `forecasting/forecast_sales.ipynb` is the executed analysis, and the data it runs on is in `forecasting/data/`.
