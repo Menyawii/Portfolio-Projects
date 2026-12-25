@@ -1,0 +1,6 @@
+record_id,week_label,region,note,model_category,your_category,match
+ORD-1042,2026-11-02,North,delivery arrived two days late,delivery,,
+ORD-1088,2026-11-09,South,unit arrived damaged replacement sent,product_quality,,
+ORD-1121,2026-11-16,East,item out of stock order held for a week,stock,,
+ORD-1177,2026-11-23,West,client says the price went up since last quarter,pricing,,
+ORD-1204,2026-11-30,North,asked to exchange for a different model,returns,,
