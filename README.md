@@ -28,6 +28,9 @@ A Power BI report on the Data Professional Survey, 630 respondents. It covers wh
 ### Sales Performance
 A Power BI report on two years of retail orders across five Romanian cities, built around three questions: which category carries the revenue, when in the week the sales land, and where returns are eating into them. Three pages, published to the web. The `forecasting/` folder takes the same order data into Python and forecasts the next quarter's revenue, with a rolling-origin backtest of seven models and prediction intervals.
 
+### AI-Assisted Weekly Reporting
+A pipeline that drafts the weekly sales report and leaves the sign-off to a person. pandas cleans the raw sales export and validates it, a Gemini call writes the week-over-week commentary by region and sorts the free-text issue notes into categories, and the result lands in a table Power BI reads with an empty `reviewed` column for the human check. The accuracy number comes from hand-checking 50 records against the model's categories.
+
 ## Structure
 
 The folders do not all hold the same thing, because the projects do not all produce the same thing.
@@ -57,3 +60,4 @@ project/
 - Portfolio page: https://rune-fir-98a.notion.site/Yousef-El-Menyawi-17d76599224d805cb708f73c5a9a5390
 - LinkedIn: https://www.linkedin.com/in/yousef-menyawi-42a830220
 - Email: ymenyawi@gmail.com
+
