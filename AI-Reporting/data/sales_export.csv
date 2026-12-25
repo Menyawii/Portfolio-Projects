@@ -1,0 +1,909 @@
+order_id,order_date,region,sales_rep,category,units,unit_price,issue_note
+ORD-1861,2026-12-08,West,Hana Adel,Hand Tools,2,59.51,
+ORD-1115,05/11/2026,West,Karim Nabil,Garden,2,62.44,"item out of stock, order held for a week"
+ORD-1786,2026-12-07,North,Hana Adel,Hand Tools,3,$34.32,asked to exchange for a different model
+ORD-1687,05/12/2026,East,Karim Nabil,Hand Tools,4,43.51,backorder pushed the delivery into next month
+ORD-1087,2026-11-03,East,Karim Nabil,Safety,2,$60.17,customer asked for a discount on the next order
+ORD-1017,03/11/2026, North,Omar Fathy,Hand Tools,2,$64.21,courier left the box at the wrong address
+ORD-1338,22/11/2026,North,Omar Fathy,Safety,3,62.40,"item out of stock, order held for a week"
+ORD-1574,2026-11-27,East,Karim Nabil,Power Tools,1,$180.16,price higher than the quote they had
+ORD-1098,2026-11-03,East,Karim Nabil,Power Tools,1,$273.99,box was crushed but the tool is fine
+ORD-1110,02/11/2026,West,Karim Nabil,Power Tools,2,$208.47,delivery arrived two days late
+ORD-1160,2026-11-15,North,Hana Adel,Accessories,5,17.58,backorder pushed the delivery into next month
+ORD-1214,2026-11-11,South,Omar Fathy,Power Tools,1,$155.74,courier left the box at the wrong address
+ORD-1185,2026-11-09,North,Omar Fathy,Power Tools,2,243.76,"quality is fine, they want a bigger order"
+ORD-1420,2026-11-21,West,Karim Nabil,Garden,2,102.34,"customer returned the item, wrong size"
+ORD-1565,27/11/2026,East,Karim Nabil,Hand Tools,3,39.10,"unit arrived damaged, replacement sent"
+ORD-1095,2026-11-07,East,Karim Nabil,Hand Tools,2,27.29,box was crushed but the tool is fine
+ORD-1735,04/12/2026, West,Hana Adel,Safety,2,$85.47,
+ORD-1722,2026-12-02,West,Karim Nabil,Hand Tools,3,$29.88,price higher than the quote they had
+ORD-1600,26/11/2026,West,Karim Nabil,Power Tools,1,$215.11,
+ORD-1251,2026-11-12,East,Karim Nabil,Power Tools,1,$178.18,client says the price went up since last quarter
+ORD-1357,2026-11-17,South,Omar Fathy,Power Tools,1,204.01,backorder pushed the delivery into next month
+ORD-1441,2026-11-22,West,Karim Nabil,Power Tools,2,178.99,backorder pushed the delivery into next month
+ORD-1670,2026-11-30,South,Omar Fathy,Power Tools,2,310.06,"customer returned the item, wrong size"
+ORD-1119,03/11/2026,West,Hana Adel,Garden,3,$83.70,box was crushed but the tool is fine
+ORD-1550,2026-11-26,East,Karim Nabil,Power Tools,2,301.09,courier left the box at the wrong address
+ORD-1069,2026-11-05,South,Mona Saleh,Hand Tools, 3 ,66.01,asked to exchange for a different model
+ORD-1294,2026-11-15,West,Karim Nabil,Garden, 3 ,89.37,"item out of stock, order held for a week"
+ORD-1440,2026-11-17,West,Hana Adel,Power Tools,1,$252.30,delivery arrived two days late
+ORD-1271,13/11/2026,West,Karim Nabil,Garden,1,$83.45,asked to exchange for a different model
+ORD-1646,2026-11-30,North,Hana Adel,Accessories,3,21.12,courier left the box at the wrong address
+ORD-1361,2026-11-16,South,Omar Fathy,Power Tools,1,307.71,
+ORD-1858,2026-12-10,West,Karim Nabil,Power Tools,1,265.25,
+ORD-1837,2026-12-10,East,Karim Nabil,Safety,2,84.10,
+ORD-1309,2026-11-16,North,Hana Adel,Hand Tools,4,$51.39,courier left the box at the wrong address
+ORD-1462,2026-11-23,North,Hana Adel,Safety,3,46.22,"customer returned the item, wrong size"
+ORD-1136,02/11/2026,West,Karim Nabil,Power Tools,1,$284.38,box was crushed but the tool is fine
+ORD-1111,02/11/2026,West,Hana Adel,Power Tools,2,$207.51,"quality is fine, they want a bigger order"
+ORD-1293,2026-11-13,West,Hana Adel,Garden, 1 ,$111.25,client says the price went up since last quarter
+ORD-1234,2026-11-12,East,Karim Nabil,Accessories,3,27.44,backorder pushed the delivery into next month
+ORD-1891,2026-12-10,West,Karim Nabil,Power Tools, 1 ,$192.94,
+ORD-1302,2026-11-20,North,Omar Fathy,Safety,2,$89.94,box was crushed but the tool is fine
+ORD-1140,2026-11-05,West,Hana Adel,Hand Tools,2,$66.63,"quality is fine, they want a bigger order"
+ORD-1063,2026-11-07,South,Omar Fathy,Accessories,3,30.81,asked to exchange for a different model
+ORD-1116,2026-11-02,West,Karim Nabil,Safety,3,77.11,
+ORD-1241,15/11/2026,East,Karim Nabil,Power Tools, 1 ,155.76,box was crushed but the tool is fine
+ORD-1704,01/12/2026,East,Karim Nabil,Accessories,5,22.67,courier left the box at the wrong address
+ORD-1799,2026-12-10,South,Omar Fathy,Power Tools, 2 ,$156.02,price higher than the quote they had
+ORD-1827,2026-12-11,East,Karim Nabil,Power Tools,1,187.81,customer asked for a discount on the next order
+ORD-1082,2026-11-02,East,Karim Nabil,Safety, 2 ,$45.34,client says the price went up since last quarter
+ORD-1052,03/11/2026,South,Omar Fathy,Power Tools,1,285.86,backorder pushed the delivery into next month
+ORD-1588,26/11/2026,West,Karim Nabil,Power Tools,1,$266.07,client says the price went up since last quarter
+ORD-1275,14/11/2026,West,Karim Nabil,Garden, 1 ,81.11,asked to exchange for a different model
+ORD-1668,2026-12-01,South,Omar Fathy,Hand Tools,4,$43.59,backorder pushed the delivery into next month
+ORD-1597,25/11/2026,West,Hana Adel,Power Tools,2,284.22,price higher than the quote they had
+ORD-1513,2026-11-28,South,Mona Saleh,Safety,3,87.17,"customer returned the item, wrong size"
+ORD-1645,01/12/2026,North,Omar Fathy,Garden,3,66.24,courier left the box at the wrong address
+ORD-1061,03/11/2026,South,Omar Fathy,Power Tools,2,282.08,
+ORD-1273,2026-11-09,West,Karim Nabil,Power Tools,1,$291.42,asked to exchange for a different model
+ORD-1125,2026-11-02,West,Karim Nabil,Power Tools,1,193.92,courier left the box at the wrong address
+ORD-1191,2026-11-12,South,Omar Fathy,Safety, 2 ,32.50,customer asked for a discount on the next order
+ORD-1622,04/12/2026,North,Omar Fathy,Power Tools,2,312.92,
+ORD-1770,07/12/2026,North,Hana Adel,Hand Tools,3,65.76,backorder pushed the delivery into next month
+ORD-1838,2026-12-13,East,Karim Nabil,Power Tools,1,224.63,"customer returned the item, wrong size"
+ORD-1254,14/11/2026,East,Karim Nabil,Accessories,4,$22.53,box was crushed but the tool is fine
+ORD-1476,2026-11-24,North,Omar Fathy,Garden,2,$43.34,"quality is fine, they want a bigger order"
+ORD-1535,2026-11-29,East,Karim Nabil,Power Tools,2,$175.66,
+ORD-1884,2026-12-12,West,Karim Nabil,Power Tools,2,181.27,"unit arrived damaged, replacement sent"
+ORD-1213,2026-11-14,South,Omar Fathy,Garden,3,$128.56,"quality is fine, they want a bigger order"
+ORD-1015,2026-11-04,North,Hana Adel,Safety,3,31.35,backorder pushed the delivery into next month
+ORD-1173,2026-11-09, North,Omar Fathy,Power Tools,1,$315.40,asked to exchange for a different model
+ORD-1710,03/12/2026,East,Karim Nabil,Safety,3,$33.58,"quality is fine, they want a bigger order"
+ORD-1425,2026-11-16,West,Hana Adel,Power Tools,1,222.50,"customer returned the item, wrong size"
+ORD-1635,2026-12-03,North,Hana Adel,Garden,3,89.53,courier left the box at the wrong address
+ORD-1603,2026-11-28,West,Hana Adel,Power Tools,1,293.32,courier left the box at the wrong address
+ORD-1128,2026-11-07,West,Karim Nabil,Power Tools, 2 ,192.24,courier left the box at the wrong address
+ORD-1266,2026-11-14,West,Hana Adel,Hand Tools,2,58.22,
+ORD-1527,2026-11-28,South,Mona Saleh,Accessories, 5 ,$30.10,
+ORD-1393,2026-11-19,East,Karim Nabil,Accessories,5,$10.46,backorder pushed the delivery into next month
+ORD-1867,2026-12-09, West,Karim Nabil,Power Tools,1,$250.67,client says the price went up since last quarter
+ORD-1452,2026-11-19,West,Hana Adel,Hand Tools,3,$64.22,customer asked for a discount on the next order
+ORD-1636,2026-12-02,North,Omar Fathy,Garden,1,118.47,"item out of stock, order held for a week"
+ORD-1691,02/12/2026,East,Karim Nabil,Hand Tools,4,$67.19,customer asked for a discount on the next order
+ORD-1175,10/11/2026,North,Hana Adel,Safety,3,$72.58,price higher than the quote they had
+ORD-1240,09/11/2026,East,Karim Nabil,Accessories,4,$32.86,"item out of stock, order held for a week"
+ORD-1509,2026-11-28,South,Omar Fathy,Hand Tools, 4 ,44.94,backorder pushed the delivery into next month
+ORD-1126,2026-11-04,West,Karim Nabil,Power Tools, 2 ,239.11,
+ORD-1529,2026-11-27,South,Omar Fathy,Accessories, 4 ,$18.84,
+ORD-1504,2026-11-28,South,Omar Fathy,Garden,2,54.73,customer asked for a discount on the next order
+ORD-1260,2026-11-10,East,Karim Nabil,Garden,2,94.26,price higher than the quote they had
+ORD-1789,2026-12-11,North,Omar Fathy,Hand Tools,3,38.31,
+ORD-1211,2026-11-12,South,Mona Saleh,Garden,1,72.42,"unit arrived damaged, replacement sent"
+ORD-1642,2026-12-01,North,Omar Fathy,Garden,2,$72.92,
+ORD-1450,2026-11-16,West,Hana Adel,Garden,1,83.60,"unit arrived damaged, replacement sent"
+ORD-1634,2026-12-05,North,Omar Fathy,Hand Tools,2,62.08,box was crushed but the tool is fine
+ORD-1122,2026-11-06,West,Karim Nabil,Power Tools,1,$177.48,asked to exchange for a different model
+ORD-1483,26/11/2026,North,Hana Adel,Accessories,4,14.20,"item out of stock, order held for a week"
+ORD-1817,2026-12-09,South,Omar Fathy,Power Tools,1,294.93,asked to exchange for a different model
+ORD-1766,2026-12-07,North,Hana Adel,Power Tools,2,$249.51,
+ORD-1123,2026-11-05,West,Hana Adel,Power Tools,2,304.06,asked to exchange for a different model
+ORD-1497,29/11/2026,South,Mona Saleh,Power Tools,2,154.70,"customer returned the item, wrong size"
+ORD-1221,13/11/2026,South,Omar Fathy,Power Tools,2,$289.55,backorder pushed the delivery into next month
+ORD-1702,2026-12-01,East,Karim Nabil,Hand Tools, 3 ,$68.10,price higher than the quote they had
+ORD-1648,2026-12-04,North,Hana Adel,Garden,3,$56.21,box was crushed but the tool is fine
+ORD-1869,2026-12-12,West,Karim Nabil,Garden,2,93.60,delivery arrived two days late
+ORD-1076,2026-11-04,East,Karim Nabil,Hand Tools,3,$55.25,"customer returned the item, wrong size"
+ORD-1264,2026-11-15,West,Karim Nabil,Hand Tools,3,26.53,"quality is fine, they want a bigger order"
+ORD-1876,13/12/2026,West,Hana Adel,Power Tools,1,173.98,
+ORD-1029,2026-11-05, North,Omar Fathy,Garden,2,129.38,"customer returned the item, wrong size"
+ORD-1678,2026-12-04,South,Mona Saleh,Hand Tools,2,$34.79,
+ORD-1114,2026-11-02,West,Karim Nabil,Power Tools,1,158.21,client says the price went up since last quarter
+ORD-1570,2026-11-24,East,Karim Nabil,Power Tools,2,238.96,delivery arrived two days late
+ORD-1824,2026-12-07,South,Omar Fathy,Power Tools,2,233.67,box was crushed but the tool is fine
+ORD-1143,05/11/2026,West,Hana Adel,Power Tools,1,$289.40,"customer returned the item, wrong size"
+ORD-1681,2026-11-30,South,Omar Fathy,Safety,2,65.51,
+ORD-1555,2026-11-25,East,Karim Nabil,Power Tools,2,302.85,
+ORD-1832,2026-12-09,East,Karim Nabil,Power Tools,2,$317.31,asked to exchange for a different model
+ORD-1784,12/12/2026,North,Hana Adel,Hand Tools,3,$38.09,asked to exchange for a different model
+ORD-1701,2026-12-06,East,Karim Nabil,Power Tools,2,$256.62,courier left the box at the wrong address
+ORD-1168,2026-11-10,North,Hana Adel,Safety,2,$41.95,"item out of stock, order held for a week"
+ORD-1131,2026-11-05,West,Hana Adel,Power Tools,2,308.14,
+ORD-1385,2026-11-16,East,Karim Nabil,Safety,2,61.83,customer asked for a discount on the next order
+ORD-1444,2026-11-18,West,Hana Adel,Power Tools,1,303.66,box was crushed but the tool is fine
+ORD-1349,2026-11-18,South,Mona Saleh,Accessories,3,$30.47,price higher than the quote they had
+ORD-1105,2026-11-08,East,Karim Nabil,Safety,2,$47.38,"customer returned the item, wrong size"
+ORD-1719,2026-12-04,East,Karim Nabil,Hand Tools,2,65.22,"unit arrived damaged, replacement sent"
+ORD-1183,2026-11-12,North,Hana Adel,Safety,2,$42.22,courier left the box at the wrong address
+ORD-1056,2026-11-06,South,Mona Saleh,Accessories, 4 ,$11.58,"quality is fine, they want a bigger order"
+ORD-1113,2026-11-04,West,Karim Nabil,Power Tools,1,$297.90,
+ORD-1673,2026-12-02,South,Mona Saleh,Hand Tools,3,$26.89,"customer returned the item, wrong size"
+ORD-1885,2026-12-13,West,Karim Nabil,Power Tools,2,188.47,courier left the box at the wrong address
+ORD-1246,2026-11-09,East,Karim Nabil,Accessories,5,$18.67,"quality is fine, they want a bigger order"
+ORD-1002,2026-11-02,,Hana Adel,Power Tools,2,165.42,"item out of stock, order held for a week"
+ORD-1253,2026-11-11,East,Karim Nabil,Accessories,3,10.63,courier left the box at the wrong address
+ORD-1396,20/11/2026,East,Karim Nabil,Hand Tools,3,$50.25,client says the price went up since last quarter
+ORD-1829,2026-12-10,East,Karim Nabil,Garden,-1,59.11,box was crushed but the tool is fine
+ORD-1756,07/12/2026,North,Omar Fathy,Safety,2,66.79,"item out of stock, order held for a week"
+ORD-1763,2026-12-07,North,Hana Adel,Hand Tools,4,40.92,"quality is fine, they want a bigger order"
+ORD-1472,2026-11-28,North,Hana Adel,Hand Tools,3,26.77,backorder pushed the delivery into next month
+ORD-1438,2026-11-16,West,Hana Adel,Hand Tools,4,62.90,"item out of stock, order held for a week"
+ORD-1276,2026-11-13,West,Karim Nabil,Power Tools,2,284.74,courier left the box at the wrong address
+ORD-1146,2026-11-05,West,Hana Adel,Power Tools,1,186.20,"quality is fine, they want a bigger order"
+ORD-1548,2026-11-29,East,Karim Nabil,Power Tools,2,207.33,asked to exchange for a different model
+ORD-1525,2026-11-27,South,Mona Saleh,Power Tools,1,$173.05,backorder pushed the delivery into next month
+ORD-1051,2026-11-08,South,Mona Saleh,Power Tools,2,236.79,backorder pushed the delivery into next month
+ORD-1197,11/11/2026,South,Omar Fathy,Safety,2,$36.42,price higher than the quote they had
+ORD-1302,2026-11-20,North,Omar Fathy,Safety,2,$89.94,box was crushed but the tool is fine
+ORD-1560,2026-11-28,East,Karim Nabil,Power Tools,1,$241.28,
+ORD-1088,2026-11-06,East,Karim Nabil,Power Tools,2,165.26,courier left the box at the wrong address
+ORD-1096,07/11/2026,East,Karim Nabil,Power Tools,1,227.68,client says the price went up since last quarter
+ORD-1478,2026-11-26,North,Omar Fathy,Safety, 3 ,50.94,"quality is fine, they want a bigger order"
+ORD-1423,2026-11-19,West,Karim Nabil,Power Tools,1,201.69,backorder pushed the delivery into next month
+ORD-1405,2026-11-20,East,Karim Nabil,Power Tools,2,$199.91,"customer returned the item, wrong size"
+ORD-1091,2026-11-06,East,Karim Nabil,Accessories,5,13.74,delivery arrived two days late
+ORD-1141,2026-11-03,West,Hana Adel,Power Tools, 2 ,221.49,
+ORD-1196,15/11/2026,South,Mona Saleh,Power Tools,2,$279.81,
+ORD-1815,2026-12-07,South,Mona Saleh,Power Tools,2,157.76,courier left the box at the wrong address
+ORD-1618,2026-12-02,North,Hana Adel,Hand Tools,3,$40.30,asked to exchange for a different model
+ORD-1121,07/11/2026,West,Karim Nabil,Hand Tools,4,38.54,customer asked for a discount on the next order
+ORD-1747,06/12/2026,West,Hana Adel,Safety,3,$79.23,"item out of stock, order held for a week"
+ORD-1524,24/11/2026,South,Omar Fathy,Hand Tools,4,25.68,"customer returned the item, wrong size"
+ORD-1650,2026-12-03,South,Mona Saleh,Safety,2,72.92,"item out of stock, order held for a week"
+ORD-1288,2026-11-15,West,Karim Nabil,Garden,2,53.75,delivery arrived two days late
+ORD-1479,2026-11-27,North,Hana Adel,Safety, 3 ,$71.30,client says the price went up since last quarter
+ORD-1430,2026-11-17,West,Hana Adel,Hand Tools,4,50.26,courier left the box at the wrong address
+ORD-1207,2026-11-12,South,Mona Saleh,Power Tools,2,309.19,
+ORD-1239,2026-11-10,East,Karim Nabil,Power Tools,2,295.60,
+ORD-1803,2026-12-11,South,Omar Fathy,Hand Tools,2,$69.54,backorder pushed the delivery into next month
+ORD-1793,2026-12-08,South,Omar Fathy,Safety,2,55.85,box was crushed but the tool is fine
+ORD-1895,07/12/2026,West,Karim Nabil,Accessories,3,32.74,client says the price went up since last quarter
+ORD-1300,2026-11-16,North,Hana Adel,Hand Tools,4,70.00,client says the price went up since last quarter
+ORD-1133,03/11/2026,West,Hana Adel,Power Tools,1,156.72,client says the price went up since last quarter
+ORD-1398,2026-11-19,East,Karim Nabil,Power Tools,2,181.87,asked to exchange for a different model
+ORD-1055,2026-11-06,South,Mona Saleh,Power Tools,2,166.62,
+ORD-1830,08/12/2026,East,Karim Nabil,Accessories,5,21.52,
+ORD-1033,2026-11-04,North,Hana Adel,Garden,1,86.66,asked to exchange for a different model
+ORD-1591,2026-11-23, West,Karim Nabil,Power Tools,1,167.83,customer asked for a discount on the next order
+ORD-1470,2026-11-28,North,Hana Adel,Power Tools,1,$196.05,courier left the box at the wrong address
+ORD-1272,14/11/2026,West,Karim Nabil,Hand Tools,2,$66.86,
+ORD-1522,2026-11-24,South,Omar Fathy,Accessories,3,$19.80,
+ORD-1455,2026-11-21,West,Hana Adel,Power Tools,1,286.83,customer asked for a discount on the next order
+ORD-1562,2026-11-23,East,Karim Nabil,Power Tools,1,$286.06,
+ORD-1392,2026-11-21,East,Karim Nabil,Power Tools,2,263.69,"unit arrived damaged, replacement sent"
+ORD-1303,2026-11-21,North,Omar Fathy,Safety,2,$38.67,client says the price went up since last quarter
+ORD-1261,2026-11-10,West,Hana Adel,Accessories,3,$28.22,"item out of stock, order held for a week"
+ORD-1844,11/12/2026,East,Karim Nabil,Hand Tools,2,$55.09,
+ORD-1277,2026-11-12,West,Hana Adel,Safety,2,57.41,"quality is fine, they want a bigger order"
+ORD-1172,2026-11-10,North,Hana Adel,Hand Tools,3,41.82,delivery arrived two days late
+ORD-1080,2026-11-07,East,Karim Nabil,Hand Tools,4,62.45,courier left the box at the wrong address
+ORD-1623,2026-11-30,North,Omar Fathy,Power Tools,2,$225.23,courier left the box at the wrong address
+ORD-1330,2026-11-17,North,Omar Fathy,Accessories,5,$12.92,box was crushed but the tool is fine
+ORD-1594,2026-11-25,West,Hana Adel,Power Tools,1,234.37,
+ORD-1312,2026-11-20,North,Hana Adel,Safety,3,62.62,client says the price went up since last quarter
+ORD-1726,2026-12-02,West,Karim Nabil,Safety, 2 ,$70.24,price higher than the quote they had
+ORD-1617,2026-12-05,North,Hana Adel,Garden, 3 ,73.02,backorder pushed the delivery into next month
+ORD-1716,2026-12-05,East,Karim Nabil,Safety,3,$31.55,
+ORD-1315,2026-11-18,North,Hana Adel,Power Tools, 1 ,281.67,
+ORD-1449,2026-11-19,West,Karim Nabil,Hand Tools,2,57.33,courier left the box at the wrong address
+ORD-1667,30/11/2026,South,Mona Saleh,Power Tools,1,216.85,asked to exchange for a different model
+ORD-1174,2026-11-15,North,Hana Adel,Garden,2,$80.42,customer asked for a discount on the next order
+ORD-1671,30/11/2026,South,Mona Saleh,Power Tools,1,165.98,box was crushed but the tool is fine
+ORD-1690,2026-12-03,East,Karim Nabil,Safety,2,70.81,
+ORD-1400,2026-11-16,East,Karim Nabil,Power Tools,1,316.63,
+ORD-1436,2026-11-18,West,Hana Adel,Power Tools,1,$246.04,"quality is fine, they want a bigger order"
+ORD-1577,2026-11-23,West,Hana Adel,Safety,3,$84.82,backorder pushed the delivery into next month
+ORD-1607,2026-11-25,West,Karim Nabil,Hand Tools,4,$42.71,customer asked for a discount on the next order
+ORD-1182,2026-11-14,North,Hana Adel,Power Tools,2,$280.33,courier left the box at the wrong address
+ORD-1446,2026-11-16,West,Hana Adel,Power Tools,1,190.51,
+ORD-1319,16/11/2026,North,Omar Fathy,Safety,2,54.28,backorder pushed the delivery into next month
+ORD-1538,2026-11-27,East,Karim Nabil,Power Tools,-1,186.77,"item out of stock, order held for a week"
+ORD-1416,2026-11-22,East,Karim Nabil,Garden,3,48.55,"customer returned the item, wrong size"
+ORD-1301,2026-11-20,North,Hana Adel,Hand Tools,2,$54.09,client says the price went up since last quarter
+ORD-1383,22/11/2026,East,Karim Nabil,Hand Tools,3,$36.01,backorder pushed the delivery into next month
+ORD-1759,2026-12-10,North,Hana Adel,Power Tools,2,$275.69,
+ORD-1135,06/11/2026,West,Hana Adel,Hand Tools,3,29.48,courier left the box at the wrong address
+ORD-1031,03/11/2026,North,Omar Fathy,Garden,1,$54.53,"unit arrived damaged, replacement sent"
+ORD-1374,2026-11-20,South,Mona Saleh,Power Tools,2,219.52,"unit arrived damaged, replacement sent"
+ORD-1150,2026-11-09,North,Hana Adel,Power Tools,2,163.73,courier left the box at the wrong address
+ORD-1652,2026-12-06,South,Mona Saleh,Garden,1,101.73,
+ORD-1703,2026-12-02,East,Karim Nabil,Garden, 2 ,94.92,price higher than the quote they had
+ORD-1339,2026-11-18,North,Hana Adel,Safety,2,$73.33,client says the price went up since last quarter
+ORD-1709,2026-12-05,East,Karim Nabil,Hand Tools,4,$54.75,asked to exchange for a different model
+ORD-1730,2026-12-02,West,Hana Adel,Safety,2,79.70,client says the price went up since last quarter
+ORD-1409,2026-11-20,East,Karim Nabil,Power Tools,2,$187.67,delivery arrived two days late
+ORD-1037,2026-11-08,South,Omar Fathy,Garden,2,$126.09,price higher than the quote they had
+ORD-1804,2026-12-09,South,Omar Fathy,Hand Tools, 4 ,56.08,"item out of stock, order held for a week"
+ORD-1649,06/12/2026,North,Hana Adel,Power Tools,2,272.47,asked to exchange for a different model
+ORD-1297,12/11/2026,West,Karim Nabil,Power Tools,-1,233.82,
+ORD-1534,2026-11-26,East,Karim Nabil,Accessories, 4 ,29.04,delivery arrived two days late
+ORD-1367,2026-11-18,South,Omar Fathy,Accessories,3,16.52,
+ORD-1775,07/12/2026,North,Omar Fathy,Hand Tools,2,61.00,backorder pushed the delivery into next month
+ORD-1282,15/11/2026,West,Hana Adel,Safety,2,41.59,price higher than the quote they had
+ORD-1238,2026-11-14,East,Karim Nabil,Power Tools,1,$267.75,"quality is fine, they want a bigger order"
+ORD-1292,2026-11-11,West,Hana Adel,Power Tools, 2 ,189.72,"item out of stock, order held for a week"
+ORD-1758,09/12/2026,North,Omar Fathy,Hand Tools, 4 ,32.36,"customer returned the item, wrong size"
+ORD-1188,2026-11-11,North,Hana Adel,Accessories,4,34.39,backorder pushed the delivery into next month
+ORD-1106,2026-11-02,East,Karim Nabil,Hand Tools,2,66.24,"unit arrived damaged, replacement sent"
+ORD-1355,2026-11-16,South,Mona Saleh,Power Tools,2,$193.50,
+ORD-1018,2026-11-08,North,Omar Fathy,Safety,3,$83.00,"quality is fine, they want a bigger order"
+ORD-1528,2026-11-28,South,Omar Fathy,Power Tools,2,$190.68,delivery arrived two days late
+ORD-1839,2026-12-10, East,Karim Nabil,Safety,2,65.00,client says the price went up since last quarter
+ORD-1030,2026-11-07,North,Omar Fathy,Power Tools,2,167.37,box was crushed but the tool is fine
+ORD-1608,27/11/2026,West,Karim Nabil,Hand Tools,2,49.44,"customer returned the item, wrong size"
+ORD-1354,21/11/2026,South,Mona Saleh,Hand Tools,2,$32.19,"unit arrived damaged, replacement sent"
+ORD-1129,2026-11-03,West,Hana Adel,Accessories,3,31.22,courier left the box at the wrong address
+ORD-1364,2026-11-17,South,Mona Saleh,Power Tools,2,212.23,"unit arrived damaged, replacement sent"
+ORD-1047,2026-11-02,South,Omar Fathy,Accessories,3,14.87,"item out of stock, order held for a week"
+ORD-1651,01/12/2026,South,Omar Fathy,Safety, 3 ,87.05,"quality is fine, they want a bigger order"
+ORD-1070,2026-11-04,South,Mona Saleh,Accessories,5,$24.26,"customer returned the item, wrong size"
+ORD-1469,25/11/2026,North,Hana Adel,Garden,2,81.63,"unit arrived damaged, replacement sent"
+ORD-1014,2026-11-04,North,Omar Fathy,Safety,3,70.87,
+ORD-1366,2026-11-18,South,Omar Fathy,Hand Tools,2,$36.10,price higher than the quote they had
+ORD-1013,2026-11-07,North,Omar Fathy,Safety,2,$69.85,client says the price went up since last quarter
+ORD-1680,2026-12-02,South,Mona Saleh,Safety,3,40.48,
+ORD-1230,2026-11-14,East,Karim Nabil,Power Tools,2,258.10,"customer returned the item, wrong size"
+ORD-1482,2026-11-27,North,Omar Fathy,Safety,2,88.16,"item out of stock, order held for a week"
+ORD-1313,2026-11-17,North,Hana Adel,Safety,2,$71.35,client says the price went up since last quarter
+ORD-1596,2026-11-23,West,Hana Adel,Power Tools,1,$194.99,asked to exchange for a different model
+ORD-1720,03/12/2026,West,Karim Nabil,Safety,3,$84.46,"quality is fine, they want a bigger order"
+ORD-1731,2026-12-06,West,Karim Nabil,Power Tools, 1 ,$272.90,courier left the box at the wrong address
+ORD-1567,28/11/2026,East,Karim Nabil,Safety,2,55.39,"item out of stock, order held for a week"
+ORD-1408,19/11/2026,East,Karim Nabil,Garden,2,67.33,delivery arrived two days late
+ORD-1316,2026-11-17,North,Omar Fathy,Hand Tools,3,$56.96,delivery arrived two days late
+ORD-1834,2026-12-13,East,Karim Nabil,Safety,-1,$62.23,client says the price went up since last quarter
+ORD-1267,2026-11-14,West,Karim Nabil,Garden,3,$103.10,
+ORD-1132,2026-11-08,West,Karim Nabil,Power Tools, 1 ,176.24,customer asked for a discount on the next order
+ORD-1664,02/12/2026,South,Omar Fathy,Hand Tools,3,27.25,box was crushed but the tool is fine
+ORD-1445,2026-11-19,West,Hana Adel,Hand Tools,2,$25.88,box was crushed but the tool is fine
+ORD-1871,07/12/2026,West,Hana Adel,Power Tools,1,$179.67,customer asked for a discount on the next order
+ORD-1856,12/12/2026,East,Karim Nabil,Power Tools,2,$212.27,"quality is fine, they want a bigger order"
+ORD-1684,05/12/2026,East,Karim Nabil,Power Tools,2,$187.34,delivery arrived two days late
+ORD-1406,22/11/2026,East,Karim Nabil,Power Tools,2,$164.93,backorder pushed the delivery into next month
+ORD-1041,2026-11-05,South,Mona Saleh,Hand Tools,2,57.02,courier left the box at the wrong address
+ORD-1216,2026-11-13,South,Omar Fathy,Garden,1,42.01,"customer returned the item, wrong size"
+ORD-1026,2026-11-06,North,Hana Adel,Power Tools,1,150.04,price higher than the quote they had
+ORD-1252,2026-11-14,East,Karim Nabil,Hand Tools,3,29.28,courier left the box at the wrong address
+ORD-1231,2026-11-09,East,Karim Nabil,Garden,-1,126.86,"unit arrived damaged, replacement sent"
+ORD-1582,2026-11-25,West,Hana Adel,Power Tools, 1 ,201.01,box was crushed but the tool is fine
+ORD-1149,2026-11-10,North,Hana Adel,Garden,2,128.65,delivery arrived two days late
+ORD-1232,2026-11-10,East,Karim Nabil,Power Tools,1,$190.14,"item out of stock, order held for a week"
+ORD-1299,2026-11-22,,Omar Fathy,Safety,3,$59.86,price higher than the quote they had
+ORD-1001,2026-11-02,North,Omar Fathy,Power Tools,1,236.26,courier left the box at the wrong address
+ORD-1220,2026-11-12,South,Omar Fathy,Garden,2,$118.42,delivery arrived two days late
+ORD-1635,2026-12-03,North,Hana Adel,Garden,3,89.53,courier left the box at the wrong address
+ORD-1696,2026-11-30,East,Karim Nabil,Hand Tools,3,62.63,box was crushed but the tool is fine
+ORD-1688,2026-12-01,East,Karim Nabil,Power Tools,2,$314.18,
+ORD-1358,2026-11-19,South,Omar Fathy,Safety,2,75.47,price higher than the quote they had
+ORD-1744,2026-12-04,West,Hana Adel,Safety,3,38.33,box was crushed but the tool is fine
+ORD-1171,2026-11-12,North,Hana Adel,Safety,2,$32.22,
+ORD-1124,06/11/2026,West,Hana Adel,Power Tools,2,165.42,price higher than the quote they had
+ORD-1202,2026-11-15,South,Mona Saleh,Power Tools, 2 ,$300.57,client says the price went up since last quarter
+ORD-1356,2026-11-21,South,Omar Fathy,Accessories,5,$16.45,delivery arrived two days late
+ORD-1094,2026-11-02,East,Karim Nabil,Power Tools,2,$172.63,
+ORD-1612,06/12/2026,North,Hana Adel,Garden,3,$114.47,price higher than the quote they had
+ORD-1484,2026-11-28,North,Omar Fathy,Garden,3,52.35,client says the price went up since last quarter
+ORD-1451,2026-11-19,West,Karim Nabil,Hand Tools, 3 ,33.39,customer asked for a discount on the next order
+ORD-1556,2026-11-24,East,Karim Nabil,Power Tools,1,195.57,courier left the box at the wrong address
+ORD-1326,2026-11-16,North,Hana Adel,Accessories,3,$27.93,
+ORD-1515,24/11/2026,South,Omar Fathy,Garden,1,$80.26,asked to exchange for a different model
+ORD-1485,27/11/2026,North,Omar Fathy,Hand Tools,2,$56.75,"unit arrived damaged, replacement sent"
+ORD-1717,2026-12-05, East,Karim Nabil,Accessories,4,$25.99,"quality is fine, they want a bigger order"
+ORD-1519,27/11/2026,South,Mona Saleh,Hand Tools,2,49.93,"quality is fine, they want a bigger order"
+ORD-1814,2026-12-12,South,Omar Fathy,Garden,3,$54.22,client says the price went up since last quarter
+ORD-1020,2026-11-02,North,Omar Fathy,Power Tools,1,189.43,
+ORD-1170,14/11/2026,North,Hana Adel,Power Tools, 1 ,191.81,client says the price went up since last quarter
+ORD-1521,2026-11-28,South,Mona Saleh,Power Tools,1,$224.72,box was crushed but the tool is fine
+ORD-1627,2026-12-06,North,Hana Adel,Hand Tools,4,43.66,customer asked for a discount on the next order
+ORD-1377,2026-11-20,South,Omar Fathy,Power Tools,1,$254.11,"item out of stock, order held for a week"
+ORD-1281,10/11/2026,West,Hana Adel,Accessories,3,21.55,
+ORD-1072,06/11/2026,South,Mona Saleh,Garden,-1,112.15,customer asked for a discount on the next order
+ORD-1325,2026-11-19, North,Omar Fathy,Safety,3,$47.59,
+ORD-1566,2026-11-27,East,Karim Nabil,Power Tools,1,176.55,price higher than the quote they had
+ORD-1337,2026-11-18,North,Omar Fathy,Garden,1,129.36,price higher than the quote they had
+ORD-1500,2026-11-24,South,Omar Fathy,Power Tools,2,290.31,"unit arrived damaged, replacement sent"
+ORD-1066,02/11/2026,South,Mona Saleh,Hand Tools,4,$53.08,
+ORD-1728,2026-12-06,West,Karim Nabil,Hand Tools, 4 ,25.53,price higher than the quote they had
+ORD-1190,2026-11-13,North,Hana Adel,Safety,3,43.32,
+ORD-1543,28/11/2026,East,Karim Nabil,Power Tools,1,$239.79,
+ORD-1768,2026-12-13,North,Omar Fathy,Garden,1,$88.08,price higher than the quote they had
+ORD-1495,28/11/2026,South,Omar Fathy,Safety,2,30.50,client says the price went up since last quarter
+ORD-1848,2026-12-08,East,Karim Nabil,Power Tools,1,204.61,courier left the box at the wrong address
+ORD-1674,01/12/2026,South,Mona Saleh,Hand Tools,2,34.16,
+ORD-1147,07/11/2026,West,Hana Adel,Power Tools,2,$216.86,customer asked for a discount on the next order
+ORD-1765,2026-12-08,North,Hana Adel,Safety,2,80.48,customer asked for a discount on the next order
+ORD-1604,26/11/2026,West,Karim Nabil,Hand Tools,4,39.60,box was crushed but the tool is fine
+ORD-1532,2026-11-24,East,Karim Nabil,Power Tools, 1 ,$286.12,
+ORD-1095,2026-11-07,East,Karim Nabil,Hand Tools,2,27.29,box was crushed but the tool is fine
+ORD-1629,2026-12-03,North,Omar Fathy,Accessories,3,$14.41,box was crushed but the tool is fine
+ORD-1868,2026-12-13,West,Hana Adel,Power Tools,2,$289.67,"item out of stock, order held for a week"
+ORD-1846,2026-12-10,East,Karim Nabil,Hand Tools,4,$50.28,"customer returned the item, wrong size"
+ORD-1816,2026-12-07,South,Mona Saleh,Power Tools, 1 ,165.12,"customer returned the item, wrong size"
+ORD-1289,2026-11-15,West,Hana Adel,Power Tools,2,245.98,asked to exchange for a different model
+ORD-1040,2026-11-02,South,Mona Saleh,Accessories,-1,18.60,
+ORD-1311,2026-11-20,North,Hana Adel,Power Tools,2,182.29,
+ORD-1345,2026-11-18,South,Omar Fathy,Accessories,3,$19.35,
+ORD-1708,2026-12-03,East,Karim Nabil,Hand Tools,3,48.14,"customer returned the item, wrong size"
+ORD-1545,29/11/2026,East,Karim Nabil,Power Tools, 2 ,166.83,
+ORD-1743,2026-12-01,West,Hana Adel,Safety,3,$37.31,box was crushed but the tool is fine
+ORD-1039,2026-11-08,South,Mona Saleh,Hand Tools,4,$69.34,box was crushed but the tool is fine
+ORD-1204,2026-11-11,South,Omar Fathy,Garden,3,$54.29,"unit arrived damaged, replacement sent"
+ORD-1006,2026-11-06,North,Hana Adel,Power Tools,1,$271.06,box was crushed but the tool is fine
+ORD-1198,2026-11-09,South,Mona Saleh,Power Tools,1,225.13,customer asked for a discount on the next order
+ORD-1724,2026-12-05,West,Hana Adel,Garden,2,80.52,
+ORD-1389,2026-11-21,East,Karim Nabil,Hand Tools,2,40.78,delivery arrived two days late
+ORD-1551,2026-11-27,East,Karim Nabil,Power Tools,1,$201.41,"unit arrived damaged, replacement sent"
+ORD-1531,2026-11-26,South,Mona Saleh,Garden,3,41.92,
+ORD-1676,2026-12-01,South,Omar Fathy,Safety,2,$35.22,delivery arrived two days late
+ORD-1217,2026-11-12,South,Omar Fathy,Power Tools,1,210.72,backorder pushed the delivery into next month
+ORD-1379,16/11/2026,East,Karim Nabil,Hand Tools,3,53.76,courier left the box at the wrong address
+ORD-1465,2026-11-28,North,Omar Fathy,Safety, 2 ,$47.82,customer asked for a discount on the next order
+ORD-1620,2026-12-02,North,Hana Adel,Garden,2,$64.71,"customer returned the item, wrong size"
+ORD-1022,07/11/2026,North,Hana Adel,Hand Tools,-1,50.49,box was crushed but the tool is fine
+ORD-1279,2026-11-12,West,Karim Nabil,Hand Tools,3,25.60,backorder pushed the delivery into next month
+ORD-1841,2026-12-10,East,Karim Nabil,Hand Tools,4,$63.40,backorder pushed the delivery into next month
+ORD-1103,2026-11-05,East,Karim Nabil,Safety,3,72.53,box was crushed but the tool is fine
+ORD-1152,10/11/2026,North,Omar Fathy,Safety,3,$52.36,price higher than the quote they had
+ORD-1686,2026-12-01,East,Karim Nabil,Power Tools,1,$252.60,
+ORD-1769,2026-12-13,North,Hana Adel,Hand Tools,-1,64.84,delivery arrived two days late
+ORD-1155,2026-11-11,North,Omar Fathy,Power Tools, 2 ,$252.95,backorder pushed the delivery into next month
+ORD-1790,07/12/2026,North,Hana Adel,Power Tools, 1 ,163.41,asked to exchange for a different model
+ORD-1233,2026-11-12,East,Karim Nabil,Accessories,3,$18.21,box was crushed but the tool is fine
+ORD-1442,2026-11-16,West,Karim Nabil,Hand Tools,-1,61.01,"unit arrived damaged, replacement sent"
+ORD-1882,12/12/2026,West,Hana Adel,Power Tools,2,221.99,delivery arrived two days late
+ORD-1248,2026-11-09,East,Karim Nabil,Safety,2,47.30,box was crushed but the tool is fine
+ORD-1208,2026-11-09,South,Omar Fathy,Garden,3,$50.36,
+ORD-1502,2026-11-23,South,Mona Saleh,Power Tools,2,286.47,box was crushed but the tool is fine
+ORD-1748,2026-12-03,West,Karim Nabil,Safety,3,31.70,customer asked for a discount on the next order
+ORD-1404,19/11/2026,East,Karim Nabil,Safety,2,$62.03,asked to exchange for a different model
+ORD-1046,2026-11-06,South,Mona Saleh,Accessories,3,28.16,courier left the box at the wrong address
+ORD-1328,2026-11-20,North,Hana Adel,Safety, 3 ,$39.96,price higher than the quote they had
+ORD-1460,2026-11-20,West,Karim Nabil,Accessories,4,24.90,asked to exchange for a different model
+ORD-1401,2026-11-20,East,Karim Nabil,Safety,2,46.41,"customer returned the item, wrong size"
+ORD-1569,2026-11-28,East,Karim Nabil,Hand Tools,4,54.32,asked to exchange for a different model
+ORD-1801,2026-12-10,South,Mona Saleh,Power Tools,1,$262.79,client says the price went up since last quarter
+ORD-1852,2026-12-10,East,Karim Nabil,Hand Tools, 2 ,68.51,asked to exchange for a different model
+ORD-1270,2026-11-14,West,Hana Adel,Hand Tools,4,60.21,"customer returned the item, wrong size"
+ORD-1064,2026-11-04,South,Mona Saleh,Hand Tools,3,$43.96,"quality is fine, they want a bigger order"
+ORD-1142,2026-11-03,West,Karim Nabil,Power Tools,1,293.68,"item out of stock, order held for a week"
+ORD-1320,19/11/2026,North,Omar Fathy,Safety,2,86.26,asked to exchange for a different model
+ORD-1559,2026-11-28,East,Karim Nabil,Power Tools,2,$288.78,delivery arrived two days late
+ORD-1333,20/11/2026,North,Omar Fathy,Safety,2,88.65,backorder pushed the delivery into next month
+ORD-1331,2026-11-22,North,Omar Fathy,Hand Tools,3,$60.38,"customer returned the item, wrong size"
+ORD-1019,2026-11-03,North,Hana Adel,Hand Tools,3,41.14,customer asked for a discount on the next order
+ORD-1435,2026-11-17,West,Karim Nabil,Hand Tools,4,48.02,"unit arrived damaged, replacement sent"
+ORD-1643,2026-12-02,North,Hana Adel,Garden,3,99.75,asked to exchange for a different model
+ORD-1340,2026-11-20,North,Hana Adel,Hand Tools,3,56.88,
+ORD-1683,2026-12-06,South,Omar Fathy,Safety,2,70.73,
+ORD-1023,08/11/2026,North,Omar Fathy,Garden,3,$110.20,courier left the box at the wrong address
+ORD-1166,2026-11-10,North,Hana Adel,Hand Tools,4,$52.91,
+ORD-1836,2026-12-12,East,Karim Nabil,Power Tools,1,$295.78,delivery arrived two days late
+ORD-1177,2026-11-10,North,Omar Fathy,Power Tools,2,205.63,customer asked for a discount on the next order
+ORD-1626,30/11/2026,North,Omar Fathy,Garden,1,69.65,courier left the box at the wrong address
+ORD-1666,2026-12-05,South,Mona Saleh,Power Tools,1,$245.06,
+ORD-1218,10/11/2026,South,Mona Saleh,Power Tools,2,212.26,delivery arrived two days late
+ORD-1514,2026-11-23,South,Mona Saleh,Accessories, 5 ,23.26,"item out of stock, order held for a week"
+ORD-1010,2026-11-03,North,Omar Fathy,Safety,3,34.39,"unit arrived damaged, replacement sent"
+ORD-1426,2026-11-22,West,Karim Nabil,Hand Tools, 4 ,$47.38,asked to exchange for a different model
+ORD-1732,03/12/2026,West,Karim Nabil,Garden,2,111.08,box was crushed but the tool is fine
+ORD-1741,2026-12-04,West,Hana Adel,Safety,3,$79.45,
+ORD-1108,2026-11-05,West,Hana Adel,Power Tools,2,302.61,"unit arrived damaged, replacement sent"
+ORD-1212,2026-11-15,South,Omar Fathy,Garden,2,126.22,"customer returned the item, wrong size"
+ORD-1195,2026-11-13,South,Omar Fathy,Safety,2,40.73,box was crushed but the tool is fine
+ORD-1161,2026-11-11,North,Hana Adel,Power Tools,2,296.41,asked to exchange for a different model
+ORD-1553,2026-11-27,East,Karim Nabil,Garden,2,92.64,box was crushed but the tool is fine
+ORD-1278,2026-11-11,West,Karim Nabil,Accessories,3,$18.89,courier left the box at the wrong address
+ORD-1156,2026-11-11,North,Omar Fathy,Power Tools,2,276.89,delivery arrived two days late
+ORD-1805,2026-12-12,South,Mona Saleh,Power Tools,1,$313.30,client says the price went up since last quarter
+ORD-1896,2026-12-13,West,Karim Nabil,Hand Tools,2,38.50,courier left the box at the wrong address
+ORD-1048,04/11/2026,South,Omar Fathy,Hand Tools,4,$35.82,asked to exchange for a different model
+ORD-1099,2026-11-04,East,Karim Nabil,Garden,3,46.91,backorder pushed the delivery into next month
+ORD-1624,2026-12-02,North,Hana Adel,Hand Tools,3,52.33,courier left the box at the wrong address
+ORD-1767,2026-12-13,North,Hana Adel,Safety,3,$77.16,"item out of stock, order held for a week"
+ORD-1899,2026-12-08, West,Hana Adel,Power Tools,2,177.88,"unit arrived damaged, replacement sent"
+ORD-1609,01/12/2026,North,Hana Adel,Safety,2,$58.60,
+ORD-1011,02/11/2026,North,Omar Fathy,Accessories,5,$20.54,price higher than the quote they had
+ORD-1335,2026-11-18,North,Hana Adel,Safety,3,44.06,price higher than the quote they had
+ORD-1229,14/11/2026,East,Karim Nabil,Garden,3,$51.09,"quality is fine, they want a bigger order"
+ORD-1778,2026-12-13,North,Hana Adel,Hand Tools,2,$66.88,
+ORD-1888,2026-12-08,West,Karim Nabil,Hand Tools,2,36.03,customer asked for a discount on the next order
+ORD-1454,16/11/2026,West,Karim Nabil,Hand Tools,3,$40.50,client says the price went up since last quarter
+ORD-1284,2026-11-11,West,Hana Adel,Hand Tools,3,$30.63,"customer returned the item, wrong size"
+ORD-1639,2026-12-02,North,Hana Adel,Garden,2,101.30,
+ORD-1054,2026-11-03,South,Mona Saleh,Accessories,3,$32.08,"customer returned the item, wrong size"
+ORD-1872,2026-12-08,West,Karim Nabil,Power Tools,1,$165.04,price higher than the quote they had
+ORD-1285,2026-11-14,West,Hana Adel,Hand Tools,3,$55.94,box was crushed but the tool is fine
+ORD-1628,2026-12-05,North,Omar Fathy,Garden,2,$81.63,courier left the box at the wrong address
+ORD-1060,2026-11-07,South,Omar Fathy,Garden,1,78.55,
+ORD-1533,2026-11-27,East,Karim Nabil,Hand Tools,2,42.14,asked to exchange for a different model
+ORD-1394,16/11/2026,East,Karim Nabil,Garden,2,$87.31,price higher than the quote they had
+ORD-1427,2026-11-21,West,Karim Nabil,Hand Tools,4,44.67,courier left the box at the wrong address
+ORD-1186,2026-11-10, North,Hana Adel,Safety,3,$38.75,
+ORD-1447,2026-11-22,West,Karim Nabil,Hand Tools,2,32.81,"customer returned the item, wrong size"
+ORD-1027,2026-11-06,North,Omar Fathy,Safety,2,$34.22,"unit arrived damaged, replacement sent"
+ORD-1304,2026-11-18,North,Omar Fathy,Power Tools,2,$166.06,
+ORD-1068,08/11/2026,South,Mona Saleh,Power Tools,2,$282.43,
+ORD-1578,2026-11-28,West,Hana Adel,Power Tools,2,$304.19,delivery arrived two days late
+ORD-1351,19/11/2026,South,Mona Saleh,Safety,3,$82.24,
+ORD-1825,2026-12-10,South,Mona Saleh,Garden,-1,$121.89,customer asked for a discount on the next order
+ORD-1151,2026-11-09,North,Hana Adel,Hand Tools,3,$61.97,"quality is fine, they want a bigger order"
+ORD-1322,22/11/2026,North,Hana Adel,Power Tools,1,266.24,"item out of stock, order held for a week"
+ORD-1024,2026-11-05,North,Hana Adel,Hand Tools,4,29.66,"item out of stock, order held for a week"
+ORD-1305,2026-11-18,North,Omar Fathy,Safety,2,$76.23,price higher than the quote they had
+ORD-1718,2026-12-03,East,Karim Nabil,Garden,3,$69.18,
+ORD-1660,30/11/2026,South,Mona Saleh,Hand Tools,3,25.80,box was crushed but the tool is fine
+ORD-1605,28/11/2026,West,Karim Nabil,Accessories,5,10.02,asked to exchange for a different model
+ORD-1073,2026-11-04,South,Omar Fathy,Power Tools,1,170.69,
+ORD-1388,20/11/2026,East,Karim Nabil,Power Tools,2,251.90,"quality is fine, they want a bigger order"
+ORD-1148,2026-11-07,West,Karim Nabil,Garden,1,$69.63,delivery arrived two days late
+ORD-1145,06/11/2026,West,Hana Adel,Power Tools,1,$220.89,
+ORD-1725,2026-12-06,West,Karim Nabil,Garden,2,43.96,client says the price went up since last quarter
+ORD-1380,2026-11-18,East,Karim Nabil,Garden,3,$82.90,"unit arrived damaged, replacement sent"
+ORD-1712,05/12/2026,East,Karim Nabil,Hand Tools,2,48.06,delivery arrived two days late
+ORD-1265,12/11/2026,West,Hana Adel,Power Tools,-1,316.75,"unit arrived damaged, replacement sent"
+ORD-1783,2026-12-07, North,Hana Adel,Hand Tools,4,$52.58,client says the price went up since last quarter
+ORD-1493,23/11/2026,North,Omar Fathy,Power Tools,-1,318.66,"quality is fine, they want a bigger order"
+ORD-1707,01/12/2026,East,Karim Nabil,Safety,3,75.19,client says the price went up since last quarter
+ORD-1117,2026-11-07,West,Hana Adel,Garden,1,$89.87,delivery arrived two days late
+ORD-1586,24/11/2026,West,Hana Adel,Power Tools,1,154.15,"unit arrived damaged, replacement sent"
+ORD-1180,2026-11-11,North,Omar Fathy,Power Tools, 2 ,268.22,courier left the box at the wrong address
+ORD-1637,04/12/2026,North,Omar Fathy,Safety,3,30.36,customer asked for a discount on the next order
+ORD-1158,2026-11-15, North,Omar Fathy,Safety,3,87.41,
+ORD-1086,2026-11-04,East,Karim Nabil,Hand Tools, 2 ,41.05,customer asked for a discount on the next order
+ORD-1492,2026-11-27,North,Hana Adel,Hand Tools,2,41.33,delivery arrived two days late
+ORD-1580,2026-11-25,West,Karim Nabil,Power Tools,2,279.06,"item out of stock, order held for a week"
+ORD-1546,2026-11-25,East,Karim Nabil,Safety,2,38.47,"quality is fine, they want a bigger order"
+ORD-1699,2026-12-02,East,Karim Nabil,Hand Tools,2,45.97,customer asked for a discount on the next order
+ORD-1474,23/11/2026,North,Hana Adel,Hand Tools,3,55.79,
+ORD-1563,29/11/2026,East,Karim Nabil,Power Tools,2,256.47,backorder pushed the delivery into next month
+ORD-1130,06/11/2026,West,Karim Nabil,Hand Tools,3,65.31,delivery arrived two days late
+ORD-1025,02/11/2026,North,Omar Fathy,Power Tools,1,$185.49,backorder pushed the delivery into next month
+ORD-1693,2026-12-03,East,Karim Nabil,Power Tools,1,$227.84,courier left the box at the wrong address
+ORD-1632,2026-12-01,North,Hana Adel,Hand Tools,2,45.70,backorder pushed the delivery into next month
+ORD-1477,2026-11-26,North,Hana Adel,Accessories,5,$20.43,"customer returned the item, wrong size"
+ORD-1792,07/12/2026,North,Hana Adel,Safety,2,$75.12,"quality is fine, they want a bigger order"
+ORD-1262,2026-11-14,West,Karim Nabil,Hand Tools,3,69.27,courier left the box at the wrong address
+ORD-1653,02/12/2026,South,Mona Saleh,Hand Tools, 3 ,26.88,
+ORD-1223,2026-11-10,South,Mona Saleh,Power Tools,1,154.29,delivery arrived two days late
+ORD-1897,12/12/2026,West,Hana Adel,Power Tools,1,174.62,delivery arrived two days late
+ORD-1640,2026-12-02,North,Omar Fathy,Hand Tools,4,44.62,"item out of stock, order held for a week"
+ORD-1169,11/11/2026,North,Hana Adel,Power Tools,1,$300.31,courier left the box at the wrong address
+ORD-1791,2026-12-11,North,Hana Adel,Hand Tools,4,69.27,
+ORD-1503,2026-11-27,South,Mona Saleh,Hand Tools,3,57.88,"unit arrived damaged, replacement sent"
+ORD-1782,11/12/2026,North,Hana Adel,Garden,1,46.49,asked to exchange for a different model
+ORD-1283,2026-11-12,West,Karim Nabil,Hand Tools,3,62.38,
+ORD-1853,2026-12-12,East,Karim Nabil,Hand Tools,4,38.51,box was crushed but the tool is fine
+ORD-1760,2026-12-07,North,Hana Adel,Hand Tools, 3 ,$59.77,price higher than the quote they had
+ORD-1075,2026-11-06,East,Karim Nabil,Power Tools,2,308.48,"customer returned the item, wrong size"
+ORD-1456,2026-11-20,West,Karim Nabil,Power Tools,1,242.63,box was crushed but the tool is fine
+ORD-1247,2026-11-10,East,Karim Nabil,Accessories,4,12.27,delivery arrived two days late
+ORD-1346,2026-11-18,South,Omar Fathy,Power Tools,1,203.68,asked to exchange for a different model
+ORD-1387,21/11/2026,East,Karim Nabil,Garden,1,$42.71,"customer returned the item, wrong size"
+ORD-1428,18/11/2026,West,Karim Nabil,Hand Tools,4,26.83,delivery arrived two days late
+ORD-1818,2026-12-09,South,Omar Fathy,Hand Tools,4,31.23,price higher than the quote they had
+ORD-1071,2026-11-02,South,Omar Fathy,Power Tools,2,266.99,delivery arrived two days late
+ORD-1043,03/11/2026,South,Mona Saleh,Garden,1,47.64,delivery arrived two days late
+ORD-1601,24/11/2026,West,Karim Nabil,Power Tools, 1 ,174.32,"quality is fine, they want a bigger order"
+ORD-1590,24/11/2026,West,Hana Adel,Safety,2,71.37,backorder pushed the delivery into next month
+ORD-1780,2026-12-13,North,Hana Adel,Hand Tools,2,$46.55,"unit arrived damaged, replacement sent"
+ORD-1036,05/11/2026,South,Omar Fathy,Garden,2,129.06,"item out of stock, order held for a week"
+ORD-1662,04/12/2026,South,Omar Fathy,Power Tools,1,196.10,delivery arrived two days late
+ORD-1165,10/11/2026,North,Hana Adel,Safety,3,$72.59,"unit arrived damaged, replacement sent"
+ORD-1448,16/11/2026,West,Hana Adel,Hand Tools,3,36.34,client says the price went up since last quarter
+ORD-1263,2026-11-11,West,Hana Adel,Hand Tools,2,29.92,
+ORD-1376,2026-11-22,South,Omar Fathy,Safety,3,79.74,"unit arrived damaged, replacement sent"
+ORD-1059,2026-11-05,South,Omar Fathy,Hand Tools, 3 ,43.75,customer asked for a discount on the next order
+ORD-1083,2026-11-04,East,Karim Nabil,Garden, 3 ,118.35,"quality is fine, they want a bigger order"
+ORD-1413,22/11/2026,East,Karim Nabil,Hand Tools,4,$44.80,asked to exchange for a different model
+ORD-1237,2026-11-14, East,Karim Nabil,Accessories,3,$18.62,delivery arrived two days late
+ORD-1085,03/11/2026,East,Karim Nabil,Power Tools,2,313.50,
+ORD-1487,2026-11-27,North,Omar Fathy,Safety,2,50.01,
+ORD-1205,10/11/2026,South,Omar Fathy,Power Tools,2,$313.94,backorder pushed the delivery into next month
+ORD-1727,2026-12-06,West,Hana Adel,Safety, 3 ,53.73,"customer returned the item, wrong size"
+ORD-1890,2026-12-11,West,Karim Nabil,Power Tools,1,162.74,courier left the box at the wrong address
+ORD-1749,2026-12-04,West,Hana Adel,Accessories,3,16.84,courier left the box at the wrong address
+ORD-1058,2026-11-06,South,Mona Saleh,Safety, 3 ,82.56,
+ORD-1579,2026-11-24,West,Hana Adel,Power Tools,2,$194.59,price higher than the quote they had
+ORD-1374,2026-11-20,South,Mona Saleh,Power Tools,2,219.52,"unit arrived damaged, replacement sent"
+ORD-1259,2026-11-10, East,Karim Nabil,Accessories,5,30.66,"item out of stock, order held for a week"
+ORD-1012,2026-11-02,North,Hana Adel,Safety,3,65.66,"customer returned the item, wrong size"
+ORD-1518,2026-11-24,South,Omar Fathy,Accessories,3,16.34,"quality is fine, they want a bigger order"
+ORD-1475,2026-11-29,North,Hana Adel,Accessories,3,26.39,"item out of stock, order held for a week"
+ORD-1348,19/11/2026,South,Mona Saleh,Safety,3,45.70,box was crushed but the tool is fine
+ORD-1466,2026-11-25,North,Omar Fathy,Power Tools,2,171.44,courier left the box at the wrong address
+ORD-1807,2026-12-07,South,Mona Saleh,Power Tools,1,216.49,asked to exchange for a different model
+ORD-1178,2026-11-09,North,Omar Fathy,Power Tools,2,285.20,customer asked for a discount on the next order
+ORD-1139,02/11/2026,West,Karim Nabil,Power Tools,2,$264.66,"item out of stock, order held for a week"
+ORD-1102,2026-11-07,East,Karim Nabil,Safety,2,88.35,client says the price went up since last quarter
+ORD-1028,05/11/2026,North,Hana Adel,Safety,3,87.33,customer asked for a discount on the next order
+ORD-1715,2026-12-06,East,Karim Nabil,Hand Tools,4,69.20,"customer returned the item, wrong size"
+ORD-1717,2026-12-05, East,Karim Nabil,Accessories,4,$25.99,"quality is fine, they want a bigger order"
+ORD-1167,2026-11-11,North,Omar Fathy,Garden,3,66.44,"customer returned the item, wrong size"
+ORD-1341,2026-11-22,North,Omar Fathy,Hand Tools, 4 ,$49.33,
+ORD-1647,06/12/2026,North,Hana Adel,Garden,1,51.20,
+ORD-1625,2026-12-01,North,Omar Fathy,Garden,3,$51.65,customer asked for a discount on the next order
+ORD-1663,2026-12-02,South,Mona Saleh,Hand Tools,2,29.53,"unit arrived damaged, replacement sent"
+ORD-1595,23/11/2026,West,Karim Nabil,Accessories, 5 ,32.08,"quality is fine, they want a bigger order"
+ORD-1713,2026-12-02,East,Karim Nabil,Accessories,3,22.06,"item out of stock, order held for a week"
+ORD-1092,2026-11-07,East,Karim Nabil,Garden, 3 ,104.35,"quality is fine, they want a bigger order"
+ORD-1162,2026-11-12,North,Hana Adel,Power Tools, 1 ,$277.99,client says the price went up since last quarter
+ORD-1870,07/12/2026,West,Hana Adel,Power Tools,1,$150.81,delivery arrived two days late
+ORD-1571,2026-11-24,East,Karim Nabil,Power Tools, 2 ,166.96,courier left the box at the wrong address
+ORD-1750,2026-12-01,,Hana Adel,Hand Tools,3,67.95,
+ORD-1855,2026-12-08,East,Karim Nabil,Power Tools,2,302.58,client says the price went up since last quarter
+ORD-1854,11/12/2026,East,Karim Nabil,Power Tools,2,$261.88,courier left the box at the wrong address
+ORD-1516,2026-11-27,South,Omar Fathy,Safety,2,54.98,courier left the box at the wrong address
+ORD-1458,2026-11-17,West,Karim Nabil,Hand Tools,4,$41.96,box was crushed but the tool is fine
+ORD-1258,2026-11-10,East,Karim Nabil,Garden,3,$102.69,"customer returned the item, wrong size"
+ORD-1552,23/11/2026,East,Karim Nabil,Power Tools,2,$202.44,backorder pushed the delivery into next month
+ORD-1461,17/11/2026,West,Hana Adel,Hand Tools, 2 ,52.37,client says the price went up since last quarter
+ORD-1090,2026-11-05,East,Karim Nabil,Garden,3,110.56,"quality is fine, they want a bigger order"
+ORD-1549,2026-11-25,East,Karim Nabil,Power Tools,1,$191.38,"unit arrived damaged, replacement sent"
+ORD-1210,2026-11-11,South,Omar Fathy,Garden,2,75.48,price higher than the quote they had
+ORD-1329,2026-11-19,,Hana Adel,Hand Tools, 3 ,$50.87,"unit arrived damaged, replacement sent"
+ORD-1104,04/11/2026,East,Karim Nabil,Safety,2,$89.60,
+ORD-1729,2026-11-30,West,Hana Adel,Safety, 2 ,51.59,
+ORD-1467,28/11/2026,North,Hana Adel,Accessories,5,$21.61,
+ORD-1894,2026-12-08,West,Hana Adel,Power Tools,2,$258.26,
+ORD-1101,02/11/2026,East,Karim Nabil,Safety,2,48.27,delivery arrived two days late
+ORD-1788,2026-12-09,North,Omar Fathy,Garden,1,128.53,"customer returned the item, wrong size"
+ORD-1074,2026-11-03,East,Karim Nabil,Power Tools,1,270.62,delivery arrived two days late
+ORD-1079,04/11/2026,East,Karim Nabil,Garden,3,75.38,"item out of stock, order held for a week"
+ORD-1797,11/12/2026,South,Omar Fathy,Power Tools,1,$153.56,
+ORD-1755,2026-12-12,North,Hana Adel,Power Tools, 2 ,278.44,
+ORD-1255,2026-11-11,East,Karim Nabil,Power Tools, 1 ,251.00,asked to exchange for a different model
+ORD-1050,2026-11-08,South,Mona Saleh,Safety,3,$84.26,asked to exchange for a different model
+ORD-1291,13/11/2026,West,Hana Adel,Accessories,4,$26.40,backorder pushed the delivery into next month
+ORD-1714,2026-12-03,East,Karim Nabil,Hand Tools,2,50.95,"quality is fine, they want a bigger order"
+ORD-1507,25/11/2026,South,Mona Saleh,Power Tools,2,$262.48,box was crushed but the tool is fine
+ORD-1883,2026-12-08,West,Karim Nabil,Power Tools,-1,$154.00,backorder pushed the delivery into next month
+ORD-1669,2026-12-05,South,Mona Saleh,Garden,3,46.86,price higher than the quote they had
+ORD-1615,03/12/2026,North,Hana Adel,Garden,2,64.75,box was crushed but the tool is fine
+ORD-1840,08/12/2026,East,Karim Nabil,Power Tools,2,211.19,box was crushed but the tool is fine
+ORD-1193,2026-11-12,South,Omar Fathy,Garden,3,50.60,client says the price went up since last quarter
+ORD-1698,01/12/2026,East,Karim Nabil,Hand Tools,4,31.56,price higher than the quote they had
+ORD-1812,2026-12-07,South,Mona Saleh,Power Tools,1,$215.96,
+ORD-1536,29/11/2026,East,Karim Nabil,Safety,3,$34.48,"unit arrived damaged, replacement sent"
+ORD-1614,2026-12-02,North,Omar Fathy,Garden,2,73.76,box was crushed but the tool is fine
+ORD-1200,15/11/2026,South,Mona Saleh,Garden,3,$120.54,delivery arrived two days late
+ORD-1540,2026-11-27,East,Karim Nabil,Garden,2,$68.29,price higher than the quote they had
+ORD-1806,12/12/2026,South,Mona Saleh,Power Tools,1,313.93,backorder pushed the delivery into next month
+ORD-1843,2026-12-07,East,Karim Nabil,Hand Tools,3,35.18,"unit arrived damaged, replacement sent"
+ORD-1777,2026-12-10,North,Hana Adel,Accessories,3,30.07,courier left the box at the wrong address
+ORD-1471,29/11/2026,North,Omar Fathy,Power Tools,1,177.54,"unit arrived damaged, replacement sent"
+ORD-1206,2026-11-10,South,Mona Saleh,Safety,2,49.14,courier left the box at the wrong address
+ORD-1776,08/12/2026,North,Hana Adel,Safety,2,$79.43,
+ORD-1403,2026-11-16,East,Karim Nabil,Hand Tools,2,54.14,customer asked for a discount on the next order
+ORD-1751,2026-12-02,West,Hana Adel,Hand Tools,4,$48.92,client says the price went up since last quarter
+ORD-1601,24/11/2026,West,Karim Nabil,Power Tools, 1 ,174.32,"quality is fine, they want a bigger order"
+ORD-1656,2026-12-05,South,Omar Fathy,Accessories,3,$18.19,"item out of stock, order held for a week"
+ORD-1573,25/11/2026,East,Karim Nabil,Power Tools,1,235.31,"quality is fine, they want a bigger order"
+ORD-1236,2026-11-09,East,Karim Nabil,Accessories,3,$13.61,backorder pushed the delivery into next month
+ORD-1494,2026-11-26,South,Mona Saleh,Power Tools,2,233.11,
+ORD-1887,08/12/2026,West,Hana Adel,Power Tools,1,$205.26,
+ORD-1245,09/11/2026,East,Karim Nabil,Power Tools,2,276.76,asked to exchange for a different model
+ORD-1602,29/11/2026,West,Hana Adel,Power Tools,1,214.08,client says the price went up since last quarter
+ORD-1774,2026-12-10,North,Omar Fathy,Garden,1,94.53,customer asked for a discount on the next order
+ORD-1118,2026-11-08, West,Hana Adel,Garden,3,76.98,client says the price went up since last quarter
+ORD-1249,2026-11-12,East,Karim Nabil,Power Tools,1,$268.19,
+ORD-1592,2026-11-24,West,Karim Nabil,Garden,2,$50.84,delivery arrived two days late
+ORD-1112,2026-11-04,West,Hana Adel,Power Tools,2,275.78,courier left the box at the wrong address
+ORD-1851,2026-12-07,East,Karim Nabil,Hand Tools,2,27.32,customer asked for a discount on the next order
+ORD-1225,2026-11-13,South,Omar Fathy,Hand Tools,4,48.32,
+ORD-1488,2026-11-27,North,Omar Fathy,Accessories,3,26.93,
+ORD-1192,2026-11-09,South,Mona Saleh,Power Tools,1,315.02,client says the price went up since last quarter
+ORD-1863,11/12/2026,West,Karim Nabil,Power Tools, 2 ,$249.00,price higher than the quote they had
+ORD-1084,2026-11-04,East,Karim Nabil,Hand Tools,2,$45.68,delivery arrived two days late
+ORD-1820,2026-12-08,South,Mona Saleh,Hand Tools,2,$66.95,
+ORD-1411,18/11/2026,East,Karim Nabil,Hand Tools,2,64.53,
+ORD-1808,2026-12-11,South,Mona Saleh,Power Tools, 1 ,$211.46,"quality is fine, they want a bigger order"
+ORD-1344,17/11/2026,South,Mona Saleh,Safety,2,51.53,
+ORD-1352,2026-11-21,South,Mona Saleh,Safety, 2 ,53.84,"customer returned the item, wrong size"
+ORD-1353,21/11/2026,South,Omar Fathy,Hand Tools,2,$35.49,"unit arrived damaged, replacement sent"
+ORD-1644,2026-11-30,North,Omar Fathy,Power Tools,2,311.74,"item out of stock, order held for a week"
+ORD-1764,2026-12-10,North,Omar Fathy,Hand Tools,4,61.67,"unit arrived damaged, replacement sent"
+ORD-1415,20/11/2026,East,Karim Nabil,Hand Tools,4,55.39,
+ORD-1308,2026-11-17,North,Omar Fathy,Safety,3,$77.52,"quality is fine, they want a bigger order"
+ORD-1407,17/11/2026,East,Karim Nabil,Safety,3,$43.30,box was crushed but the tool is fine
+ORD-1508,2026-11-28,South,Mona Saleh,Power Tools,1,$312.52,courier left the box at the wrong address
+ORD-1517,2026-11-27,South,Mona Saleh,Power Tools,1,188.63,"item out of stock, order held for a week"
+ORD-1523,2026-11-26,South,Mona Saleh,Power Tools,1,213.47,delivery arrived two days late
+ORD-1323,2026-11-18,North,Hana Adel,Garden,1,$51.61,box was crushed but the tool is fine
+ORD-1822,10/12/2026,South,Omar Fathy,Garden,3,44.55,"item out of stock, order held for a week"
+ORD-1464,2026-11-27,North,Omar Fathy,Power Tools, 1 ,301.52,
+ORD-1035,2026-11-06,South,Omar Fathy,Hand Tools,2,$61.15,price higher than the quote they had
+ORD-1675,03/12/2026,South,Mona Saleh,Power Tools,1,167.98,"quality is fine, they want a bigger order"
+ORD-1089,2026-11-02,East,Karim Nabil,Power Tools,1,201.72,client says the price went up since last quarter
+ORD-1057,2026-11-06,South,Mona Saleh,Power Tools,2,$236.39,"quality is fine, they want a bigger order"
+ORD-1419,2026-11-20,West,Hana Adel,Garden,3,$65.14,courier left the box at the wrong address
+ORD-1412,2026-11-19,East,Karim Nabil,Power Tools,2,243.69,asked to exchange for a different model
+ORD-1835,2026-12-10,East,Karim Nabil,Safety,2,69.07,"quality is fine, they want a bigger order"
+ORD-1100,2026-11-04,East,Karim Nabil,Safety,2,41.90,client says the price went up since last quarter
+ORD-1785,08/12/2026,North,Hana Adel,Safety,3,$31.44,"quality is fine, they want a bigger order"
+ORD-1280,12/11/2026,West,Hana Adel,Hand Tools,4,35.10,
+ORD-1067,02/11/2026,South,Omar Fathy,Accessories,3,34.29,"customer returned the item, wrong size"
+ORD-1343,22/11/2026,South,Omar Fathy,Power Tools,1,182.69,price higher than the quote they had
+ORD-1327,2026-11-19,North,Omar Fathy,Safety, 2 ,79.04,"customer returned the item, wrong size"
+ORD-1700,2026-12-03,East,Karim Nabil,Accessories,4,$14.68,customer asked for a discount on the next order
+ORD-1137,2026-11-05,West,Hana Adel,Power Tools, 1 ,203.78,asked to exchange for a different model
+ORD-1752,2026-12-05,West,Karim Nabil,Safety,3,$38.02,"item out of stock, order held for a week"
+ORD-1510,2026-11-27,South,Omar Fathy,Power Tools,2,$164.46,courier left the box at the wrong address
+ORD-1685,2026-12-04,East,Karim Nabil,Safety,-1,$58.78,
+ORD-1833,2026-12-12,East,Karim Nabil,Power Tools, 1 ,261.01,client says the price went up since last quarter
+ORD-1044,2026-11-06,South,Omar Fathy,Power Tools,1,$303.82,client says the price went up since last quarter
+ORD-1298,2026-11-10,West,Hana Adel,Power Tools,2,233.53,"unit arrived damaged, replacement sent"
+ORD-1153,10/11/2026,North,Omar Fathy,Safety,3,$58.47,delivery arrived two days late
+ORD-1547,2026-11-25,East,Karim Nabil,Power Tools,1,295.04,price higher than the quote they had
+ORD-1362,19/11/2026,South,Mona Saleh,Garden,1,$110.05,client says the price went up since last quarter
+ORD-1654,2026-12-05, South,Mona Saleh,Hand Tools,4,39.34,"customer returned the item, wrong size"
+ORD-1745,2026-11-30,West,Karim Nabil,Safety,2,65.74,customer asked for a discount on the next order
+ORD-1381,17/11/2026,East,Karim Nabil,Safety,2,89.14,backorder pushed the delivery into next month
+ORD-1800,08/12/2026,South,Mona Saleh,Power Tools,2,170.72,asked to exchange for a different model
+ORD-1898,2026-12-11,West,Hana Adel,Power Tools,1,$280.55,"quality is fine, they want a bigger order"
+ORD-1463,29/11/2026,North,Hana Adel,Power Tools,1,$270.82,price higher than the quote they had
+ORD-1176,2026-11-09, North,Hana Adel,Hand Tools,3,$26.99,
+ORD-1541,28/11/2026,East,Karim Nabil,Power Tools,1,$192.29,"quality is fine, they want a bigger order"
+ORD-1324,2026-11-18,,Hana Adel,Safety,2,$41.24,"quality is fine, they want a bigger order"
+ORD-1274,2026-11-13,West,Karim Nabil,Power Tools,1,$271.76,customer asked for a discount on the next order
+ORD-1310,19/11/2026,North,Omar Fathy,Safety,2,83.14,customer asked for a discount on the next order
+ORD-1692,06/12/2026,East,Karim Nabil,Accessories,4,$29.69,"item out of stock, order held for a week"
+ORD-1889,2026-12-12,West,Karim Nabil,Safety,3,73.10,asked to exchange for a different model
+ORD-1811,2026-12-09,South,Omar Fathy,Accessories, 4 ,31.95,
+ORD-1257,2026-11-10,East,Karim Nabil,Garden,1,63.15,box was crushed but the tool is fine
+ORD-1762,2026-12-11,North,Omar Fathy,Garden,1,127.86,asked to exchange for a different model
+ORD-1893,2026-12-07,West,Hana Adel,Garden,3,$124.05,
+ORD-1798,09/12/2026,South,Mona Saleh,Safety,2,30.10,asked to exchange for a different model
+ORD-1491,2026-11-24,North,Omar Fathy,Power Tools,1,202.52,box was crushed but the tool is fine
+ORD-1134,2026-11-04,West,Karim Nabil,Hand Tools,4,$68.31,"quality is fine, they want a bigger order"
+ORD-1677,2026-12-02,South,Mona Saleh,Hand Tools,2,$53.09,customer asked for a discount on the next order
+ORD-1422,2026-11-19,West,Karim Nabil,Safety,3,80.97,"customer returned the item, wrong size"
+ORD-1163,2026-11-10,North,Omar Fathy,Power Tools,2,243.94,
+ORD-1638,2026-12-04,North,Omar Fathy,Hand Tools,3,36.48,asked to exchange for a different model
+ORD-1009,2026-11-07,North,Omar Fathy,Safety,3,$61.51,"customer returned the item, wrong size"
+ORD-1179,2026-11-14,North,Hana Adel,Safety,2,69.84,client says the price went up since last quarter
+ORD-1610,04/12/2026,North,Hana Adel,Garden,1,$72.77,
+ORD-1418,2026-11-19,East,Karim Nabil,Hand Tools,2,49.75,backorder pushed the delivery into next month
+ORD-1242,2026-11-11,East,Karim Nabil,Power Tools,1,$166.64,price higher than the quote they had
+ORD-1360,2026-11-19,South,Mona Saleh,Power Tools,-1,$174.34,
+ORD-1417,19/11/2026,East,Karim Nabil,Safety,2,$72.51,delivery arrived two days late
+ORD-1587,2026-11-25,West,Hana Adel,Garden,3,53.57,
+ORD-1631,2026-12-04,North,Omar Fathy,Power Tools, 2 ,$242.08,
+ORD-1734,01/12/2026,West,Hana Adel,Safety,3,54.82,price higher than the quote they had
+ORD-1865,2026-12-10,West,Karim Nabil,Power Tools,1,$264.91,customer asked for a discount on the next order
+ORD-1850,2026-12-12,East,Karim Nabil,Garden,1,$99.55,"quality is fine, they want a bigger order"
+ORD-1433,2026-11-17,West,Hana Adel,Accessories,5,30.65,client says the price went up since last quarter
+ORD-1561,2026-11-28,East,Karim Nabil,Power Tools,1,204.66,courier left the box at the wrong address
+ORD-1424,18/11/2026,West,Hana Adel,Power Tools,-1,289.68,price higher than the quote they had
+ORD-1593,28/11/2026,West,Hana Adel,Power Tools,1,$266.52,asked to exchange for a different model
+ORD-1564,2026-11-23,East,Karim Nabil,Power Tools,1,$309.84,backorder pushed the delivery into next month
+ORD-1078,05/11/2026,East,Karim Nabil,Accessories,5,12.66,asked to exchange for a different model
+ORD-1754,2026-12-03,West,Hana Adel,Power Tools,1,$275.12,
+ORD-1032,07/11/2026,North,Hana Adel,Safety, 3 ,84.85,"quality is fine, they want a bigger order"
+ORD-1201,2026-11-14,South,Mona Saleh,Garden,3,$129.65,"item out of stock, order held for a week"
+ORD-1819,2026-12-13,South,Mona Saleh,Power Tools,1,262.74,"customer returned the item, wrong size"
+ORD-1659,2026-12-05,South,Mona Saleh,Hand Tools,2,54.59,"customer returned the item, wrong size"
+ORD-1194,2026-11-12,South,Omar Fathy,Hand Tools,3,$51.22,box was crushed but the tool is fine
+ORD-1369,22/11/2026,South,Mona Saleh,Hand Tools,3,37.88,price higher than the quote they had
+ORD-1616,2026-12-06,North,Hana Adel,Garden,1,105.76,delivery arrived two days late
+ORD-1268,2026-11-14,West,Hana Adel,Power Tools,1,272.78,client says the price went up since last quarter
+ORD-1332,2026-11-21,North,Omar Fathy,Hand Tools,4,$52.98,
+ORD-1053,2026-11-07,South,Omar Fathy,Garden,2,$90.08,
+ORD-1554,2026-11-28,East,Karim Nabil,Power Tools,2,$281.65,
+ORD-1049,2026-11-04,South,Omar Fathy,Hand Tools,4,30.90,client says the price went up since last quarter
+ORD-1706,2026-12-02,East,Karim Nabil,Hand Tools, 4 ,$54.57,asked to exchange for a different model
+ORD-1287,2026-11-13,West,Hana Adel,Hand Tools, 3 ,46.58,client says the price went up since last quarter
+ORD-1589,23/11/2026,West,Hana Adel,Garden,2,$104.47,"item out of stock, order held for a week"
+ORD-1365,2026-11-19,South,Mona Saleh,Garden,1,89.80,"customer returned the item, wrong size"
+ORD-1003,06/11/2026,North,Omar Fathy,Safety,2,64.98,delivery arrived two days late
+ORD-1189,2026-11-13,North,Hana Adel,Accessories,5,$19.70,client says the price went up since last quarter
+ORD-1672,2026-12-03,South,Mona Saleh,Hand Tools,3,49.35,"unit arrived damaged, replacement sent"
+ORD-1655,2026-12-01,South,Mona Saleh,Garden,1,69.20,courier left the box at the wrong address
+ORD-1881,10/12/2026,West,Hana Adel,Garden,3,59.42,
+ORD-1512,27/11/2026,South,Omar Fathy,Accessories,4,28.07,backorder pushed the delivery into next month
+ORD-1886,2026-12-13,West,Karim Nabil,Power Tools,1,$272.60,customer asked for a discount on the next order
+ORD-1542,2026-11-23,East,Karim Nabil,Hand Tools,3,37.27,price higher than the quote they had
+ORD-1127,2026-11-03,West,Hana Adel,Power Tools,2,$197.18,customer asked for a discount on the next order
+ORD-1256,2026-11-10,East,Karim Nabil,Power Tools,2,293.33,box was crushed but the tool is fine
+ORD-1224,2026-11-13,South,Mona Saleh,Garden,3,$49.44,"unit arrived damaged, replacement sent"
+ORD-1781,2026-12-07,North,Omar Fathy,Power Tools,2,$239.95,
+ORD-1391,2026-11-20,East,Karim Nabil,Power Tools,1,218.96,
+ORD-1138,2026-11-02,West,Hana Adel,Power Tools,2,$313.30,"item out of stock, order held for a week"
+ORD-1306,2026-11-18,North,Omar Fathy,Hand Tools,3,$49.93,
+ORD-1568,26/11/2026,East,Karim Nabil,Hand Tools,4,36.60,
+ORD-1657,2026-12-03,South,Mona Saleh,Hand Tools,2,$56.24,"quality is fine, they want a bigger order"
+ORD-1520,2026-11-29,South,Omar Fathy,Safety,2,65.31,client says the price went up since last quarter
+ORD-1572,2026-11-27,East,Karim Nabil,Hand Tools,2,$29.05,customer asked for a discount on the next order
+ORD-1081,2026-11-02,East,Karim Nabil,Accessories,3,34.55,client says the price went up since last quarter
+ORD-1187,11/11/2026,North,Hana Adel,Power Tools, 1 ,215.23,
+ORD-1062,2026-11-05,South,Omar Fathy,Power Tools,1,$229.52,"unit arrived damaged, replacement sent"
+ORD-1682,06/12/2026,South,Mona Saleh,Hand Tools,2,$43.32,"unit arrived damaged, replacement sent"
+ORD-1209,09/11/2026,South,Omar Fathy,Hand Tools, 4 ,$48.47,asked to exchange for a different model
+ORD-1421,2026-11-19,West,Karim Nabil,Hand Tools,4,48.68,delivery arrived two days late
+ORD-1157,2026-11-09,North,Hana Adel,Safety,2,$65.73,customer asked for a discount on the next order
+ORD-1866,2026-12-12,West,Hana Adel,Accessories,5,29.17,client says the price went up since last quarter
+ORD-1375,2026-11-21,South,Mona Saleh,Accessories,3,23.04,"item out of stock, order held for a week"
+ORD-1295,2026-11-14,West,Karim Nabil,Hand Tools,2,$34.59,client says the price went up since last quarter
+ORD-1429,2026-11-19,West,Karim Nabil,Hand Tools,2,48.64,asked to exchange for a different model
+ORD-1371,2026-11-22,South,Omar Fathy,Power Tools,1,302.35,"unit arrived damaged, replacement sent"
+ORD-1250,2026-11-11, East,Karim Nabil,Safety,2,$64.68,"quality is fine, they want a bigger order"
+ORD-1457,2026-11-18,West,Karim Nabil,Garden,1,$112.44,"item out of stock, order held for a week"
+ORD-1739,02/12/2026,West,Hana Adel,Accessories,4,33.26,client says the price went up since last quarter
+ORD-1399,19/11/2026,East,Karim Nabil,Safety,3,$43.53,client says the price went up since last quarter
+ORD-1845,2026-12-08,East,Karim Nabil,Power Tools,1,$290.76,backorder pushed the delivery into next month
+ORD-1395,19/11/2026,East,Karim Nabil,Hand Tools,4,62.74,
+ORD-1679,2026-11-30,South,Mona Saleh,Hand Tools,2,51.96,backorder pushed the delivery into next month
+ORD-1228,09/11/2026,East,Karim Nabil,Garden,1,$80.72,"item out of stock, order held for a week"
+ORD-1661,2026-12-04,South,Mona Saleh,Hand Tools,4,38.63,"item out of stock, order held for a week"
+ORD-1077,2026-11-06,East,Karim Nabil,Power Tools,1,$153.13,"item out of stock, order held for a week"
+ORD-1537,2026-11-29,East,Karim Nabil,Hand Tools,2,45.19,price higher than the quote they had
+ORD-1021,2026-11-03,North,Omar Fathy,Safety,2,45.76,asked to exchange for a different model
+ORD-1864,2026-12-13,West,Karim Nabil,Hand Tools,2,44.67,"quality is fine, they want a bigger order"
+ORD-1004,2026-11-04,North,Omar Fathy,Accessories,3,11.16,"unit arrived damaged, replacement sent"
+ORD-1235,2026-11-13,East,Karim Nabil,Accessories,4,29.73,backorder pushed the delivery into next month
+ORD-1286,11/11/2026,West,Hana Adel,Power Tools,2,272.70,client says the price went up since last quarter
+ORD-1107,2026-11-03,East,Karim Nabil,Safety,3,45.71,
+ORD-1658,30/11/2026,South,Mona Saleh,Power Tools,2,206.64,
+ORD-1599,26/11/2026,West,Karim Nabil,Power Tools,2,318.87,price higher than the quote they had
+ORD-1505,2026-11-24,South,Mona Saleh,Accessories,4,$31.27,"quality is fine, they want a bigger order"
+ORD-1378,2026-11-22,South,Mona Saleh,Power Tools,2,$267.68,asked to exchange for a different model
+ORD-1787,2026-12-12,North,Hana Adel,Hand Tools,2,$55.49,
+ORD-1694,2026-12-05,East,Karim Nabil,Hand Tools,4,$42.77,
+ORD-1613,30/11/2026,North,Omar Fathy,Hand Tools, 3 ,$62.45,"unit arrived damaged, replacement sent"
+ORD-1307,2026-11-22,North,Omar Fathy,Safety,3,50.02,"item out of stock, order held for a week"
+ORD-1334,19/11/2026,North,Omar Fathy,Hand Tools,3,64.97,backorder pushed the delivery into next month
+ORD-1757,2026-12-12,North,Omar Fathy,Hand Tools,4,62.60,asked to exchange for a different model
+ORD-1665,2026-11-30,South,Omar Fathy,Hand Tools,2,58.41,
+ORD-1576,29/11/2026,East,Karim Nabil,Safety,3,57.61,customer asked for a discount on the next order
+ORD-1611,2026-12-06,North,Omar Fathy,Hand Tools,2,$55.32,"unit arrived damaged, replacement sent"
+ORD-1630,2026-12-05,North,Hana Adel,Power Tools,-1,$277.98,"quality is fine, they want a bigger order"
+ORD-1901,2026-12-07,West,Karim Nabil,Power Tools,1,315.20,"quality is fine, they want a bigger order"
+ORD-1042,05/11/2026,South,Omar Fathy,Accessories,5,$18.31,courier left the box at the wrong address
+ORD-1244,2026-11-13,East,Karim Nabil,Accessories,5,32.76,
+ORD-1181,2026-11-11,North,Omar Fathy,Accessories,5,$17.81,courier left the box at the wrong address
+ORD-1794,2026-12-13,South,Omar Fathy,Power Tools, 2 ,$172.80,delivery arrived two days late
+ORD-1243,2026-11-11,East,Karim Nabil,Hand Tools,3,$25.94,"quality is fine, they want a bigger order"
+ORD-1641,2026-12-03,North,Omar Fathy,Power Tools,2,185.28,"quality is fine, they want a bigger order"
+ORD-1498,2026-11-29, South,Mona Saleh,Hand Tools,4,68.29,customer asked for a discount on the next order
+ORD-1439,22/11/2026,West,Hana Adel,Power Tools,2,280.72,backorder pushed the delivery into next month
+ORD-1879,13/12/2026,West,Hana Adel,Safety,3,57.13,backorder pushed the delivery into next month
+ORD-1501,24/11/2026,South,Mona Saleh,Safety,3,$52.16,delivery arrived two days late
+ORD-1372,2026-11-18,South,Mona Saleh,Accessories,5,$10.40,box was crushed but the tool is fine
+ORD-1526,2026-11-24,South,Omar Fathy,Power Tools,2,273.80,"quality is fine, they want a bigger order"
+ORD-1473,2026-11-27,North,Omar Fathy,Accessories,5,24.25,
+ORD-1511,2026-11-26,South,Mona Saleh,Accessories,3,32.72,
+ORD-1621,2026-12-03,North,Hana Adel,Garden,3,$48.22,"item out of stock, order held for a week"
+ORD-1222,10/11/2026,South,Mona Saleh,Accessories,3,28.34,delivery arrived two days late
+ORD-1738,2026-12-02,West,Hana Adel,Garden,1,61.48,"quality is fine, they want a bigger order"
+ORD-1842,2026-12-08,East,Karim Nabil,Garden,2,57.32,
+ORD-1557,2026-11-29,East,Karim Nabil,Power Tools, 2 ,301.78,"item out of stock, order held for a week"
+ORD-1199,2026-11-13,South,Mona Saleh,Garden,-1,$68.24,delivery arrived two days late
+ORD-1120,2026-11-07,West,Karim Nabil,Power Tools,2,$197.90,courier left the box at the wrong address
+ORD-1633,2026-12-06,North,Hana Adel,Garden,1,$49.15,backorder pushed the delivery into next month
+ORD-1431,2026-11-20,West,Karim Nabil,Hand Tools,4,44.81,"quality is fine, they want a bigger order"
+ORD-1459,21/11/2026,West,Hana Adel,Hand Tools,3,35.23,"quality is fine, they want a bigger order"
+ORD-1771,2026-12-10,North,Omar Fathy,Garden,2,$125.03,
+ORD-1045,2026-11-03,South,Mona Saleh,Accessories,5,$13.90,delivery arrived two days late
+ORD-1736,2026-12-03,West,Hana Adel,Safety,3,$44.13,backorder pushed the delivery into next month
+ORD-1414,2026-11-19,East,Karim Nabil,Power Tools, 1 ,$313.08,client says the price went up since last quarter
+ORD-1740,2026-12-05,West,Hana Adel,Safety,3,$72.23,
+ORD-1370,2026-11-17,South,Mona Saleh,Hand Tools,2,$36.77,courier left the box at the wrong address
+ORD-1219,2026-11-12,South,Mona Saleh,Accessories,3,16.09,customer asked for a discount on the next order
+ORD-1585,2026-11-26,West,Hana Adel,Safety,2,$81.80,
+ORD-1065,05/11/2026,South,Mona Saleh,Hand Tools,3,40.21,courier left the box at the wrong address
+ORD-1530,2026-11-25,South,Omar Fathy,Safety,2,32.05,"item out of stock, order held for a week"
+ORD-1290,14/11/2026,West,Hana Adel,Safety,2,$67.99,"item out of stock, order held for a week"
+ORD-1558,2026-11-27,East,Karim Nabil,Power Tools,1,$159.66,customer asked for a discount on the next order
+ORD-1877,2026-12-07,West,Hana Adel,Hand Tools,4,42.34,"customer returned the item, wrong size"
+ORD-1034,08/11/2026,South,Mona Saleh,Garden,1,$95.19,
+ORD-1584,2026-11-29,West,Karim Nabil,Power Tools,1,300.09,delivery arrived two days late
+ORD-1619,04/12/2026,North,Hana Adel,Power Tools,-1,$246.99,"customer returned the item, wrong size"
+ORD-1443,16/11/2026,West,Karim Nabil,Hand Tools,2,40.92,client says the price went up since last quarter
+ORD-1359,2026-11-19,South,Mona Saleh,Power Tools,2,$171.10,box was crushed but the tool is fine
+ORD-1390,2026-11-20,East,Karim Nabil,Hand Tools,4,$45.92,customer asked for a discount on the next order
+ORD-1109,2026-11-05,West,Karim Nabil,Power Tools,2,$233.59,"quality is fine, they want a bigger order"
+ORD-1796,09/12/2026,South,Mona Saleh,Hand Tools,3,58.90,delivery arrived two days late
+ORD-1761,2026-12-09,North,Omar Fathy,Safety,2,58.28,box was crushed but the tool is fine
+ORD-1711,2026-11-30,East,Karim Nabil,Accessories,-1,11.42,box was crushed but the tool is fine
+ORD-1005,2026-11-02,North,Hana Adel,Safety,-1,64.25,price higher than the quote they had
+ORD-1386,18/11/2026,East,Karim Nabil,Power Tools,1,181.01,asked to exchange for a different model
+ORD-1873,10/12/2026,West,Karim Nabil,Power Tools,2,209.32,
+ORD-1697,2026-12-03,East,Karim Nabil,Hand Tools,3,$67.79,backorder pushed the delivery into next month
+ORD-1384,21/11/2026,East,Karim Nabil,Safety,2,33.67,box was crushed but the tool is fine
+ORD-1215,2026-11-12,South,Mona Saleh,Safety,2,$83.73,backorder pushed the delivery into next month
+ORD-1862,10/12/2026,West,Karim Nabil,Power Tools,1,156.06,client says the price went up since last quarter
+ORD-1598,25/11/2026,West,Karim Nabil,Hand Tools,4,54.39,"quality is fine, they want a bigger order"
+ORD-1342,2026-11-22,North,Omar Fathy,Power Tools,2,$217.69,box was crushed but the tool is fine
+ORD-1490,2026-11-25,North,Omar Fathy,Hand Tools,2,34.29,"item out of stock, order held for a week"
+ORD-1892,11/12/2026,West,Karim Nabil,Power Tools,2,271.10,
+ORD-1753,01/12/2026,West,Karim Nabil,Hand Tools,3,33.55,
+ORD-1695,2026-12-05,East,Karim Nabil,Hand Tools,2,67.67,client says the price went up since last quarter
+ORD-1496,2026-11-28,South,Mona Saleh,Safety, 3 ,$73.84,customer asked for a discount on the next order
+ORD-1583,2026-11-28,West,Karim Nabil,Garden,2,$62.48,"item out of stock, order held for a week"
+ORD-1486,2026-11-24,North,Hana Adel,Accessories,4,$18.79,backorder pushed the delivery into next month
+ORD-1321,2026-11-17,North,Hana Adel,Power Tools,1,$259.57,courier left the box at the wrong address
+ORD-1506,2026-11-29,South,Omar Fathy,Hand Tools,4,26.44,"unit arrived damaged, replacement sent"
+ORD-1434,2026-11-19,West,Hana Adel,Garden,3,102.09,asked to exchange for a different model
+ORD-1823,2026-12-07,South,Mona Saleh,Power Tools,2,$230.34,box was crushed but the tool is fine
+ORD-1164,2026-11-10,North,Hana Adel,Power Tools,1,162.27,courier left the box at the wrong address
+ORD-1575,2026-11-24,East,Karim Nabil,Safety, 3 ,44.56,
+ORD-1772,2026-12-13,North,Omar Fathy,Power Tools,1,273.16,"unit arrived damaged, replacement sent"
+ORD-1489,2026-11-28,North,Omar Fathy,Accessories,-1,$30.78,delivery arrived two days late
+ORD-1705,2026-11-30,East,Karim Nabil,Hand Tools,2,$25.02,box was crushed but the tool is fine
+ORD-1779,09/12/2026,North,Hana Adel,Hand Tools,3,51.01,"unit arrived damaged, replacement sent"
+ORD-1581,29/11/2026,West,Karim Nabil,Accessories,4,29.77,
+ORD-1860,2026-12-09,West,Karim Nabil,Accessories,3,32.50,courier left the box at the wrong address
+ORD-1093,08/11/2026,East,Karim Nabil,Safety,2,60.33,customer asked for a discount on the next order
+ORD-1880,2026-12-08,West,Hana Adel,Power Tools,2,$262.79,"item out of stock, order held for a week"
+ORD-1499,27/11/2026,South,Omar Fathy,Accessories, 5 ,$30.76,courier left the box at the wrong address
+ORD-1347,2026-11-22,South,Omar Fathy,Safety,2,35.65,backorder pushed the delivery into next month
+ORD-1874,2026-12-09,West,Hana Adel,Power Tools,1,$159.35,"customer returned the item, wrong size"
+ORD-1813,2026-12-13,South,Mona Saleh,Power Tools,1,207.04,customer asked for a discount on the next order
+ORD-1689,2026-12-05,East,Karim Nabil,Hand Tools,2,38.63,
+ORD-1008,2026-11-08,North,Hana Adel,Hand Tools,4,$60.75,customer asked for a discount on the next order
+ORD-1802,2026-12-12,South,Omar Fathy,Power Tools,1,$198.86,courier left the box at the wrong address
+ORD-1809,2026-12-13,South,Omar Fathy,Power Tools,2,$314.82,"unit arrived damaged, replacement sent"
+ORD-1878,2026-12-07,West,Hana Adel,Safety,2,$78.12,"item out of stock, order held for a week"
+ORD-1723,30/11/2026,West,Hana Adel,Hand Tools,-1,68.36,
+ORD-1016,2026-11-03,North,Hana Adel,Power Tools,2,160.02,courier left the box at the wrong address
+ORD-1296,2026-11-12,West,Hana Adel,Garden, 2 ,$89.96,
+ORD-1468,2026-11-26,North,Hana Adel,Power Tools, 2 ,155.03,client says the price went up since last quarter
+ORD-1314,2026-11-16,North,Hana Adel,Safety,2,67.52,
+ORD-1038,03/11/2026,South,Omar Fathy,Power Tools,2,$167.37,"item out of stock, order held for a week"
+ORD-1159,2026-11-10,North,Hana Adel,Hand Tools,3,47.21,
+ORD-1000,2026-11-02,North,Omar Fathy,Hand Tools,4,27.17,backorder pushed the delivery into next month
+ORD-1795,2026-12-08,South,Omar Fathy,Power Tools,2,166.10,
+ORD-1363,2026-11-22,South,Mona Saleh,Power Tools,2,$315.29,box was crushed but the tool is fine
+ORD-1317,2026-11-20,North,Hana Adel,Hand Tools,4,$44.38,box was crushed but the tool is fine
+ORD-1539,25/11/2026,East,Karim Nabil,Power Tools,2,$211.37,courier left the box at the wrong address
+ORD-1350,2026-11-16,South,Mona Saleh,Power Tools,1,180.73,delivery arrived two days late
+ORD-1007,05/11/2026,North,Omar Fathy,Safety,3,55.66,price higher than the quote they had
+ORD-1184,2026-11-12,North,Hana Adel,Power Tools,2,165.38,"unit arrived damaged, replacement sent"
+ORD-1397,2026-11-21,East,Karim Nabil,Accessories,4,16.23,price higher than the quote they had
+ORD-1544,2026-11-29,East,Karim Nabil,Power Tools,1,$281.06,client says the price went up since last quarter
+ORD-1746,02/12/2026,West,Hana Adel,Safety,-1,$47.65,"item out of stock, order held for a week"
+ORD-1144,2026-11-05,West,Hana Adel,Hand Tools,4,38.27,
+ORD-1847,2026-12-08,East,Karim Nabil,Power Tools,2,$170.49,asked to exchange for a different model
+ORD-1849,2026-12-13,East,Karim Nabil,Power Tools,2,$249.55,"customer returned the item, wrong size"
+ORD-1721,01/12/2026,West,Karim Nabil,Power Tools,2,202.60,
+ORD-1382,20/11/2026,East,Karim Nabil,Safety,3,30.28,customer asked for a discount on the next order
+ORD-1773,2026-12-08,North,Omar Fathy,Hand Tools,4,55.28,"quality is fine, they want a bigger order"
+ORD-1368,2026-11-16,South,Mona Saleh,Hand Tools,4,31.90,asked to exchange for a different model
+ORD-1857,2026-12-08,East,Karim Nabil,Safety,3,67.46,
+ORD-1821,2026-12-08,South,Omar Fathy,Power Tools, 2 ,215.31,"customer returned the item, wrong size"
+ORD-1737,2026-12-01,West,Hana Adel,Safety,2,$77.11,client says the price went up since last quarter
+ORD-1432,18/11/2026,West,Karim Nabil,Hand Tools,2,61.71,price higher than the quote they had
+ORD-1269,2026-11-14,West,Hana Adel,Power Tools,2,$223.53,
+ORD-1410,18/11/2026,East,Karim Nabil,Accessories,3,14.06,box was crushed but the tool is fine
+ORD-1097,04/11/2026,East,Karim Nabil,Safety,3,$74.74,
+ORD-1875,08/12/2026,West,Karim Nabil,Power Tools,2,256.09,price higher than the quote they had
+ORD-1900,2026-12-09,West,Hana Adel,Power Tools,2,$287.18,
+ORD-1480,29/11/2026,North,Hana Adel,Garden,3,78.55,box was crushed but the tool is fine
+ORD-1859,2026-12-08,West,Karim Nabil,Accessories,-1,34.46,courier left the box at the wrong address
+ORD-1154,2026-11-11,North,Hana Adel,Hand Tools,2,45.88,"quality is fine, they want a bigger order"
+ORD-1742,2026-12-02,West,Hana Adel,Power Tools,-1,165.95,"quality is fine, they want a bigger order"
+ORD-1826,2026-12-10, South,Mona Saleh,Power Tools,2,$195.24,
+ORD-1318,2026-11-22,North,Omar Fathy,Safety,2,32.36,backorder pushed the delivery into next month
+ORD-1481,2026-11-29,North,Omar Fathy,Accessories,5,11.09,"unit arrived damaged, replacement sent"
+ORD-1453,17/11/2026, West,Karim Nabil,Hand Tools,4,$66.08,"item out of stock, order held for a week"
+ORD-1606,24/11/2026,West,Karim Nabil,Power Tools,2,$242.85,price higher than the quote they had
+ORD-1437,2026-11-21,West,Hana Adel,Hand Tools,3,60.44,
+ORD-1733,05/12/2026,West,Hana Adel,Safety,2,50.98,asked to exchange for a different model
+ORD-1203,2026-11-15,South,Omar Fathy,Garden,1,123.75,backorder pushed the delivery into next month
+ORD-1226,2026-11-14,East,Karim Nabil,Safety,2,33.83,"quality is fine, they want a bigger order"
+ORD-1810,10/12/2026,South,Mona Saleh,Garden,2,$62.94,box was crushed but the tool is fine
+ORD-1373,2026-11-17,South,Omar Fathy,Power Tools,2,291.48,courier left the box at the wrong address
+ORD-1402,2026-11-16,East,Karim Nabil,Power Tools,1,152.32,customer asked for a discount on the next order
+ORD-1828,2026-12-08,East,Karim Nabil,Power Tools,1,$223.42,asked to exchange for a different model
+ORD-1831,2026-12-09,East,Karim Nabil,Hand Tools,2,$39.30,customer asked for a discount on the next order
+ORD-1227,2026-11-14,East,Karim Nabil,Safety, 3 ,52.51,customer asked for a discount on the next order
+ORD-1336,2026-11-18,North,Hana Adel,Power Tools,-1,221.83,
